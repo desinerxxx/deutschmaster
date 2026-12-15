@@ -4,6 +4,18 @@ Bu dosya [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/) biçimini izle
 
 ## [Unreleased]
 
+## [0.18.0] - 2026-12-15
+
+### Eklendi
+- PyInstaller tarifi (`DeutschMaster.spec`, onedir) ve Inno Setup kurulum betiği (`installer/DeutschMaster.iss`, kullanıcı klasörüne kurulum, sessiz mod).
+- `tools/sign_release.py`: Ed25519 anahtar üretme ve kurulum dosyası imzalama.
+- Güncelleme açık anahtarı tanımlandı (`config/update_keys.py`).
+- EXE çalışırken Supabase bilgileri için herkese açık publishable varsayılanı (ortam değişkeni öncelikli).
+- Testler: `tests/test_release_build.py` (12) (toplam 316 test).
+
+### Düzeltildi
+- `tools/sign_release.py` tools/ klasöründen çalıştırıldığında proje paketlerini bulamıyordu.
+
 ## [0.17.0] - 2026-12-15
 
 ### Eklendi

@@ -2,7 +2,7 @@
 
 Bu dosya, geliştirmenin nerede kaldığını ve bir sonraki adımı kaydeder. Her aşama bitiminde güncellenir.
 
-**Son güncelleme:** 2026-12-15 · **Geçerli sürüm:** 0.17.0
+**Son güncelleme:** 2026-12-15 · **Geçerli sürüm:** 0.18.0
 
 ## Aşama durumu
 
@@ -25,7 +25,7 @@ Bu dosya, geliştirmenin nerede kaldığını ve bir sonraki adımı kaydeder. H
 | 15 | GitHub ve GitHub Actions (`.github/workflows/`) | ✅ Tamamlandı (276 test geçti; depo bağlantısı kurulmadı, iş akışları yerelde doğrulanmadı) |
 | 16 | Otomatik EXE güncelleme sistemi | ✅ Tamamlandı (298 test geçti; imza anahtarı henüz üretilmedi, gerçek güncelleme denenmedi) |
 | 17 | Testler | ✅ Tamamlandı (304 test geçti; uçtan uca içerik ve uygulama güncellemesi akışları eklendi) |
-| 18 | Windows EXE ve Setup (`installer/`) | Bekliyor |
+| 18 | Windows EXE ve Setup (`installer/`) | ✅ Tamamlandı (316 test geçti; EXE ve kurulum dosyası derlendi, sessiz kurulum/kaldırma ve imza doğrulandı; kod imzalama sertifikası YOK) |
 
 ## Aşama 1'de oluşturulanlar
 
@@ -177,7 +177,25 @@ Bu girdiler gelmeden Supabase bağlantısı kurulduğu iddia edilmeyecek.
 
 ## Sonraki adım
 
-**Aşama 18:** PyInstaller ile EXE ve Inno Setup kurulum dosyası. Kurulum dosyasının imzalanması için kod imzalama sertifikası gerekebilir; yoksa imzasız dağıtım olarak işaretlenecek. Bu aşamada Aşama 16'daki imza anahtarı da üretilmeli.
+**Sonraki adım:** Sürüm 0.18.0 kurulum dosyasını GitHub Release olarak yayınlamak ve `app_versions` tablosuna imzalı satırı eklemek (ikisi de dış eylem; onay gerekir). Kod imzalama sertifikası (Windows SmartScreen uyarısını kaldırmak için) ayrıca alınmalı.
+
+## Aşama 18'de oluşturulanlar
+
+- `DeutschMaster.spec`: PyInstaller tarifi (onedir). İçerik, VERSION ve varlıklar pakete girer; tests, supabase ve `.env` girmez.
+- `installer/DeutschMaster.iss`: Inno Setup betiği. Kullanıcı klasörüne kurulur (yönetici yetkisi gerekmez), `CloseApplications=yes`, sessiz kurulum desteği. Sürüm `/DMyAppVersion` ile verilir.
+- `config/settings.py`: EXE çalışırken ortam değişkeni yoksa herkese açık publishable proje bilgisi kullanılır. Geliştirmede bu varsayılan yoktur; ortam değişkenleri okunur. (Önceki `.env` dosyası uygulama tarafından okunmuyordu; artık EXE bu bilgiyi kendisi taşıyor.)
+- `config/update_keys.py`: Ed25519 açık anahtarı tanımlandı (`BKC3nXk/...`). Aşama 16'da None olan alan artık dolu.
+- `tools/sign_release.py`: anahtar üretme (`generate-key`) ve kurulum dosyasını imzalama (`sign`). Sürüm VERSION dosyasıyla eşleşmezse reddeder.
+- Özel anahtar: `C:\Users\User\.deutschmaster\update_signing_private.key` (depo dışında). **Yedekleyin**; kaybolursa yeni anahtarla güncelleme dağıtılamaz.
+- `tests/test_release_build.py` (12 test).
+
+**Doğrulananlar:** EXE duman testi (çıkış kodu 0), kurulum dosyasının sessiz kurulumu/kaldırması, kurulan sürümün 0.18.0 olması, imzanın açık anahtarla doğrulanması.
+
+**Bilinen sınırlar (Aşama 18):**
+- Kod imzalama sertifikası yok: Windows SmartScreen uyarısı çıkabilir.
+- Kurulum dosyası ve EXE depoya girmez (`dist/`, `installer/Output/` git dışı); GitHub Release olarak ayrıca yüklenmeli.
+- Dağıtım dosyaları henüz Supabase'e (`app_versions`) eklenmedi; bu, yayınlama onayı gerektirir.
+- Açılışta zorunlu güncelleme engeli yok (Aşama 16'dan beri).
 
 ## Aşama 17'de eklenenler
 

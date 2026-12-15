@@ -44,9 +44,22 @@ class CloudConfig:
         return bool(self.url and self.publishable_key)
 
 
+# Paketlenmiş (EXE) uygulama için herkese açık Supabase proje bilgileri. Bunlar istemci
+# tarafında zaten görünür olacak değerlerdir (publishable anahtar); gizli anahtar DEĞİLDİR.
+# Geliştirmede ve testlerde bu değerler kullanılmaz; yalnızca ortam değişkenleri okunur.
+PUBLIC_SUPABASE_URL = "https://epahlzyeposriwssyucq.supabase.co"
+PUBLIC_SUPABASE_PUBLISHABLE_KEY = "sb_publishable_iL53xYwQ2gjnw7LeFLsXKg_i4eVsyRK"
+
+
 def load_cloud_config() -> CloudConfig:
-    """Ortam değişkenlerinden Supabase yapılandırmasını okur. Eksikse None döner."""
-    return CloudConfig(
-        url=os.environ.get(ENV_SUPABASE_URL) or None,
-        publishable_key=os.environ.get(ENV_SUPABASE_PUBLISHABLE_KEY) or None,
-    )
+    """Supabase yapılandırmasını okur.
+
+    Önce ortam değişkenlerine bakılır. Ortam değişkeni yoksa ve uygulama paketlenmişse
+    (EXE) herkese açık proje bilgileri kullanılır; geliştirmede bu varsayılan yoktur.
+    """
+    url = os.environ.get(ENV_SUPABASE_URL) or None
+    key = os.environ.get(ENV_SUPABASE_PUBLISHABLE_KEY) or None
+    if getattr(sys, "frozen", False):
+        url = url or PUBLIC_SUPABASE_URL
+        key = key or PUBLIC_SUPABASE_PUBLISHABLE_KEY
+    return CloudConfig(url=url, publishable_key=key)

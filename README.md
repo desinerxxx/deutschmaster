@@ -3,7 +3,17 @@
 Sıfırdan başlayıp A1, A2 ve B1 seviyelerini tamamlamanızı sağlayan Windows masaüstü Almanca eğitim platformu.
 Eğitim açıklamaları Türkçedir; Almanca örnekler, diyaloglar ve metinler Türkçe çevirileriyle birlikte sunulur.
 
-> **Durum:** Aşama 1–17 tamamlandı (sürüm 0.17.0). Supabase migration'ları uzak projeye henüz uygulanmadı ve GitHub deposu henüz bağlanmadı. Ayrıntılı ilerleme için [PROGRESS.md](PROGRESS.md) dosyasına bakın.
+> **Durum:** Aşama 1–18 tamamlandı (sürüm 0.18.0). Kurulum dosyası yerelde derlendi; kod imzalama sertifikası yok, GitHub Release henüz yayınlanmadı.
+
+## Derleme ve yayın
+
+```powershell
+python -m PyInstaller --noconfirm --clean DeutschMaster.spec
+& "C:\Users\User\AppData\Local\Programs\Inno Setup 6\ISCC.exe" /DMyAppVersion=0.18.0 installer\DeutschMaster.iss
+python tools\sign_release.py sign installer\Output\DeutschMaster-Setup-0.18.0.exe 0.18.0 $env:USERPROFILE\.deutschmaster\update_signing_private.key
+```
+
+Özel anahtar depoda veya EXE içinde bulunmaz; yedeğini güvenli bir yerde tutun. Supabase migration'ları uzak projeye henüz uygulanmadı ve GitHub deposu henüz bağlanmadı. Ayrıntılı ilerleme için [PROGRESS.md](PROGRESS.md) dosyasına bakın.
 
 ## GitHub ve CI
 
