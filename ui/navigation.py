@@ -34,10 +34,10 @@ NAV_ITEMS: tuple[NavItem, ...] = (
     NavItem("exams", "Sınavlar", "★", None),
     NavItem("review", "Günlük Tekrar", "↻", None),
     NavItem("statistics", "İstatistikler", "▦", None),
-    NavItem("achievements", "Başarılar", "♛", 12),
+    NavItem("achievements", "Başarılar", "♛", None),
     NavItem("profile", "Profil", "◉", None),
     NavItem("settings", "Ayarlar", "⚙", None),
-    NavItem("updates", "Güncellemeler", "⟳", 16),
+    NavItem("updates", "Güncellemeler", "⟳", None),
 )
 
 

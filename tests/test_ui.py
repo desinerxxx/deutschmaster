@@ -147,18 +147,31 @@ def test_every_menu_item_opens_without_error(qapp, isolated_data_dir):
         window.close()
 
 
-def test_pending_sections_name_their_stage(qapp, isolated_data_dir):
+def test_no_section_is_left_as_placeholder(qapp, isolated_data_dir, tmp_path):
+    # Tüm menü bölümleri tamamlandı: veri bağlıyken yer tutucu (PendingPage) kalmamalı.
+    from config.settings import RESOURCE_ROOT
+    from database.sqlite.content_importer import import_package
+    from database.sqlite.content_repository import ContentRepository
+    from database.sqlite.engine import create_db_engine, initialize_schema, make_session_factory
+    from database.sqlite.repository import ProgressRepository
+    from database.sqlite.sync_service import SyncService
     from ui.main_window import MainWindow
 
-    window = MainWindow()
+    engine = create_db_engine(tmp_path / "wired.db")
+    initialize_schema(engine)
+    factory = make_session_factory(engine)
+    for level in ("A1", "A2", "B1"):
+        import_package(factory, RESOURCE_ROOT / "content" / level)
+    window = MainWindow(repository=ProgressRepository(factory), content=ContentRepository(factory),
+                        sync=SyncService(factory))
     try:
-        window.navigate("achievements")
-        page = window._pages["achievements"]
-        assert isinstance(page, PendingPage)
-        label_texts = " ".join(label.text() for label in page.findChildren(QLabel))
-        assert "Aşama 12" in label_texts
+        assert all(item.stage is None for item in NAV_ITEMS)
+        for item in NAV_ITEMS:
+            window.navigate(item.key)
+            assert not isinstance(window._pages[item.key], PendingPage), item.key
     finally:
         window.close()
+        engine.dispose()
 
 
 def test_settings_page_follows_theme_without_loop(qapp, isolated_data_dir):

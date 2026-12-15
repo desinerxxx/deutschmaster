@@ -110,6 +110,7 @@ def main(argv: list[str] | None = None) -> int:
 
         window.show()
         window.start_background_sync()
+        window.start_update_gate()
         log.info("Pencere gösterildi (tema: %s)", window.theme_name)
         return app.exec()
     finally:

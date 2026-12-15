@@ -19,13 +19,27 @@ Bu dosya, geliştirmenin nerede kaldığını ve bir sonraki adımı kaydeder. H
 | 9 | Kelime ve flashcard sistemi | ✅ Tamamlandı (159 test geçti, duman testi OK; A1, A2, B1 için 24'er kelime; Windows'ta görsel kontrol bekliyor) |
 | 10 | Dinleme ve konuşma modülleri | ✅ Tamamlandı (174 test geçti, duman testi OK; 35 ders diyaloğu sesle okunuyor; Almanca ses bu makinede yok, Windows'ta ses paketi eklendikten sonra kontrol edilmeli) |
 | 11 | Okuma ve yazma modülleri | ✅ Tamamlandı (202 test geçti, duman testi OK; her seviyede 2 okuma metni, 3 yazma görevi, 6 çeviri cümlesi) |
-| 12 | Sınav ve istatistik sistemi | ✅ Tamamlandı (218 test geçti, duman testi OK; her seviyede 10 soruluk sınav; Başarılar ekranı bu aşamada yapılmadı) |
+| 12 | Sınav ve istatistik sistemi | ✅ Tamamlandı (218 test geçti, duman testi OK; her seviyede 10 soruluk sınav; Başarılar ekranı sonradan gerçek verilerle eklendi) |
 | 13 | Yönetici paneli | ✅ Tamamlandı (242 test geçti, SQL testleri gerçek PostgreSQL'de geçti, duman testi OK; canlı Supabase'de doğrulanmadı) |
 | 14 | İçerik güncelleme sistemi | ✅ Tamamlandı (267 test geçti, duman testi OK; canlı sunucuda denetlenmedi) |
 | 15 | GitHub ve GitHub Actions (`.github/workflows/`) | ✅ Tamamlandı (276 test geçti; depo bağlantısı kurulmadı, iş akışları yerelde doğrulanmadı) |
-| 16 | Otomatik EXE güncelleme sistemi | ✅ Tamamlandı (298 test geçti; imza anahtarı henüz üretilmedi, gerçek güncelleme denenmedi) |
+| 16 | Otomatik EXE güncelleme sistemi | ✅ Tamamlandı (imza anahtarı üretildi, 0.18.0 yayında; zorunlu güncelleme kapısı açılışta çalışıyor) |
 | 17 | Testler | ✅ Tamamlandı (304 test geçti; uçtan uca içerik ve uygulama güncellemesi akışları eklendi) |
 | 18 | Windows EXE ve Setup (`installer/`) | ✅ Tamamlandı (316 test geçti; EXE ve kurulum dosyası derlendi, sessiz kurulum/kaldırma ve imza doğrulandı; kod imzalama sertifikası YOK) |
+
+## Tamamlama turu (sonradan eklenenler)
+
+- Başarılar ekranı: `core/achievements.py` (saf hesaplama, 7 başarı), `database/sqlite/achievement_stats.py` (gerçek kayıtlardan okuma), `ui/achievements/achievements_page.py`.
+- Güncellemeler sayfası: `ui/updates/updates_page.py`. Uygulama ve içerik güncelleme kartları artık yalnızca burada (Ayarlar'dan kaldırıldı).
+- Zorunlu güncelleme kapısı: `ui/updates/mandatory_gate.py`. Açılışta arka planda denetler; zorunlu sürüm varsa pencereyi kilitler, "Şimdi güncelle" ya da "Kapat" sunar. Ağ yoksa uygulama çevrimdışı açılır.
+- İçerik paketleri: `tools/build_content_package.py` ile üretildi; `content-1.0.0` sürümü GitHub Release olarak yayında; Supabase `content_versions` tablosuna A1, A2, B1 için 1.0.0 satırları eklendi (SHA-256 değerleri eşleşiyor).
+- Yer tutucu (`PendingPage`) sayfası artık hiçbir menü öğesinde kullanılmıyor.
+- Sürüm 0.18.0 hâlâ geçerli; bu değişiklikler bir sonraki sürümde (0.19.0) EXE ve kurulum dosyası olarak yayınlanacak.
+
+**Bilinen sınırlar (tamamlama turu):**
+- İçerik paketleri sürüm 1.0.0; EXE içindeki paket de 1.0.0 olduğu için istemci bu paketi indirmez (yalnızca daha yeni sürüm indirilir).
+- Dersler, kelimeler ve sınavlar canlı Supabase tablolarına yüklenmedi; içerik şimdilik yerel paketlerden okunuyor.
+- Canlı kayıt/giriş akışı bu makinede uçtan uca denenmedi.
 
 ## Aşama 1'de oluşturulanlar
 

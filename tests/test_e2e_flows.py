@@ -184,8 +184,8 @@ def test_main_window_wires_update_services_into_settings(qapp, tmp_path, monkeyp
     app_updates = AppUpdateService(api, public_key_b64=public, download_dir=tmp_path)
     window = MainWindow(content_updates=content, app_updates=app_updates)
     try:
-        window.navigate("settings")
-        page = window._pages["settings"]
+        window.navigate("updates")
+        page = window._pages["updates"]
         assert page.findChildren(AppUpdateCard) and page.findChildren(ContentUpdateCard)
         # Servis bağlıyken düğmeler etkin
         card = page.findChildren(AppUpdateCard)[0]
@@ -201,8 +201,8 @@ def test_main_window_without_services_shows_unavailable_cards(qapp, tmp_path, mo
 
     window = MainWindow()
     try:
-        window.navigate("settings")
-        card = window._pages["settings"].findChildren(AppUpdateCard)[0]
+        window.navigate("updates")
+        card = window._pages["updates"].findChildren(AppUpdateCard)[0]
         assert not card._check_btn.isEnabled()
     finally:
         window.close()

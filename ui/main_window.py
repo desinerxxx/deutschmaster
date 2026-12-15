@@ -50,7 +50,10 @@ from ui.vocabulary.review_page import ReviewPage
 from ui.vocabulary.vocabulary_page import VocabularyPage
 from ui.navigation import NAV_ITEMS, NavItem, find_index
 from ui.profile.profile_page import ProfilePage
+from ui.achievements.achievements_page import AchievementsPage
 from ui.pending_page import PendingPage
+from ui.updates.mandatory_gate import check_mandatory_update, present_mandatory_update
+from ui.updates.updates_page import UpdatesPage
 from ui.settings.settings_page import SettingsPage
 from ui.theme import Palette, build_stylesheet, get_palette
 from ui.widgets import make_label
@@ -161,10 +164,13 @@ class MainWindow(QMainWindow):
             page = TranslationPage()
         elif item.key == "profile" and self._sync is not None:
             page = ProfilePage(self._account, self._sync, self._remote_factory, admin=self._admin)
+        elif item.key == "achievements" and self._repository:
+            page = AchievementsPage(self._repository)
+        elif item.key == "updates":
+            page = UpdatesPage(content_updates=self._content_updates, app_updates=self._app_updates)
         elif item.key == "settings":
             goal = self._repository.get_daily_goal() if self._repository else 20
-            page = SettingsPage(self._palette.name, goal, content_updates=self._content_updates,
-                                app_updates=self._app_updates)
+            page = SettingsPage(self._palette.name, goal)
             page.theme_changed.connect(lambda name: self.apply_theme(name))
             page.daily_goal_changed.connect(self._on_goal_changed)
             page.backup_requested.connect(lambda: self._on_backup(page))
@@ -173,6 +179,16 @@ class MainWindow(QMainWindow):
             page = PendingPage(item)
             page.navigate_requested.connect(self.navigate)
         return page
+
+    def start_update_gate(self) -> None:
+        """Açılışta zorunlu uygulama güncellemesi varsa pencereyi kilitler (arka planda denetler)."""
+        service = self._app_updates
+        if service is None:
+            return
+        check_mandatory_update(
+            service, read_version(),
+            lambda offer: present_mandatory_update(self, service, offer),
+        )
 
     def _create_vocabulary_page(self, key: str) -> QWidget:
         assert self._content is not None and self._repository is not None
@@ -211,7 +227,7 @@ class MainWindow(QMainWindow):
         self._stack.setCurrentWidget(page)
         if isinstance(page, (DashboardPage, LearnPage, TwoPaneLearningPage, GrammarHostPage,
                              VocabularyPage, FlashcardPage, ReviewPage, ListenSpeakPage,
-                             ExamPage, StatisticsPage)):
+                             ExamPage, StatisticsPage, AchievementsPage)):
             page.refresh()
         self._fade_in(page)
 

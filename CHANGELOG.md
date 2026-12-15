@@ -4,6 +4,17 @@ Bu dosya [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/) biçimini izle
 
 ## [Unreleased]
 
+### Eklendi
+- Başarılar ekranı: 7 başarı, gerçek ders, gramer, kelime, sınav, seri ve çalışma süresi kayıtlarına göre hesaplanır (`core/achievements.py`, `database/sqlite/achievement_stats.py`).
+- Güncellemeler sayfası: uygulama ve içerik güncellemeleri tek yerde.
+- Zorunlu güncelleme kapısı: açılışta zorunlu sürüm varsa pencere kilitlenir; "Şimdi güncelle" ya da "Kapat" sunulur (`ui/updates/mandatory_gate.py`).
+- `tools/build_content_package.py`: seviye içerik paketi (zip) ve SHA-256 üretir.
+- İçerik paketleri 1.0.0 (A1, A2, B1) `content-1.0.0` sürümünde yayınlandı.
+
+### Değişti
+- Ayarlar'daki güncelleme kartları Güncellemeler sayfasına taşındı.
+- Tüm menü bölümleri gerçek işlevlere bağlandı; yer tutucu sayfa kalmadı.
+
 ## [0.18.0] - 2026-12-15
 
 ### Eklendi
