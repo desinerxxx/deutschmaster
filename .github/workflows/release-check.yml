@@ -19,7 +19,7 @@ jobs:
       PYTHONUTF8: "1"
     steps:
       - name: Depoyu al
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           persist-credentials: false
 
