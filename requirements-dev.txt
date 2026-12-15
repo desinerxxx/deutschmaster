@@ -1,6 +1,6 @@
 # Geliştirme ve derleme bağımlılıkları
 -r requirements.txt
-pytest>=8.0
+pytest>=9.2.0
 pyinstaller>=6.0
 pgserver>=0.1.4
 psycopg[binary]>=3.2
