@@ -3,6 +3,6 @@
 pytest>=8.0
 pyinstaller>=6.0
 pgserver>=0.1.4
-psycopg[binary]>=3.2
+psycopg[binary]>=3.3.10
 # İş akışı dosyalarını doğrulayan testler için (yalnızca geliştirme).
 pyyaml>=6.0
