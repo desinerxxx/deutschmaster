@@ -235,11 +235,12 @@ class TwoPaneLearningPage(QWidget):
             layout.addWidget(card)
         layout.addStretch(1)
         self._list_scroll.setWidget(host)
+        # Sayfaya her girişte ders listesi açılır; önceki ayrıntı ekranı kalmaz.
+        self._open_id = None
+        self._stack.setCurrentWidget(self._list_scroll)
 
     def show_list(self) -> None:
         self.refresh()
-        self._open_id = None
-        self._stack.setCurrentWidget(self._list_scroll)
 
     # ---- ayrıntı --------------------------------------------------------------
     def open_item(self, item_id: int) -> None:

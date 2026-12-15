@@ -4,6 +4,12 @@ Bu dosya [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/) biçimini izle
 
 ## [Unreleased]
 
+### Eklendi
+- `.github/workflows/build-release.yml`: `v*` etiketinde EXE ve kurulum dosyası derlenir, SHA-256 yazılır, yapıcı olarak yüklenir (imzasız, yayın yapmaz).
+
+### Düzeltildi
+- README sürüm ve durum bilgisi güncel hâle getirildi; yayın adımları GitHub Releases ile uyumlu.
+
 ## [0.19.0] - 2026-12-15
 
 ### Eklendi
