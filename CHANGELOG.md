@@ -4,6 +4,11 @@ Bu dosya [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/) biçimini izle
 
 ## [Unreleased]
 
+## [0.17.0] - 2026-12-15
+
+### Eklendi
+- `tests/test_e2e_flows.py` (6 test): içerik denetimi-indirme-kurulum zinciri, imzalı uygulama güncellemesi zinciri, Ayarlar'ın yeni servislere bağlanması (toplam 304 test).
+
 ## [0.16.0] - 2026-12-15
 
 ### Eklendi

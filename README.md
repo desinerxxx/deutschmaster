@@ -3,7 +3,7 @@
 Sıfırdan başlayıp A1, A2 ve B1 seviyelerini tamamlamanızı sağlayan Windows masaüstü Almanca eğitim platformu.
 Eğitim açıklamaları Türkçedir; Almanca örnekler, diyaloglar ve metinler Türkçe çevirileriyle birlikte sunulur.
 
-> **Durum:** Aşama 1–16 tamamlandı (sürüm 0.16.0). Supabase migration'ları uzak projeye henüz uygulanmadı ve GitHub deposu henüz bağlanmadı. Ayrıntılı ilerleme için [PROGRESS.md](PROGRESS.md) dosyasına bakın.
+> **Durum:** Aşama 1–17 tamamlandı (sürüm 0.17.0). Supabase migration'ları uzak projeye henüz uygulanmadı ve GitHub deposu henüz bağlanmadı. Ayrıntılı ilerleme için [PROGRESS.md](PROGRESS.md) dosyasına bakın.
 
 ## GitHub ve CI
 

@@ -2,7 +2,7 @@
 
 Bu dosya, geliştirmenin nerede kaldığını ve bir sonraki adımı kaydeder. Her aşama bitiminde güncellenir.
 
-**Son güncelleme:** 2026-12-15 · **Geçerli sürüm:** 0.16.0
+**Son güncelleme:** 2026-12-15 · **Geçerli sürüm:** 0.17.0
 
 ## Aşama durumu
 
@@ -24,7 +24,7 @@ Bu dosya, geliştirmenin nerede kaldığını ve bir sonraki adımı kaydeder. H
 | 14 | İçerik güncelleme sistemi | ✅ Tamamlandı (267 test geçti, duman testi OK; canlı sunucuda denetlenmedi) |
 | 15 | GitHub ve GitHub Actions (`.github/workflows/`) | ✅ Tamamlandı (276 test geçti; depo bağlantısı kurulmadı, iş akışları yerelde doğrulanmadı) |
 | 16 | Otomatik EXE güncelleme sistemi | ✅ Tamamlandı (298 test geçti; imza anahtarı henüz üretilmedi, gerçek güncelleme denenmedi) |
-| 17 | Testler | Bekliyor |
+| 17 | Testler | ✅ Tamamlandı (304 test geçti; uçtan uca içerik ve uygulama güncellemesi akışları eklendi) |
 | 18 | Windows EXE ve Setup (`installer/`) | Bekliyor |
 
 ## Aşama 1'de oluşturulanlar
@@ -177,7 +177,20 @@ Bu girdiler gelmeden Supabase bağlantısı kurulduğu iddia edilmeyecek.
 
 ## Sonraki adım
 
-**Aşama 17:** Testler. Mevcut testler gözden geçirilip eksik kalan uçtan uca akışlar (kayıt/giriş, eşitleme, içerik ve uygulama güncellemesi) tamamlanacak.
+**Aşama 18:** PyInstaller ile EXE ve Inno Setup kurulum dosyası. Kurulum dosyasının imzalanması için kod imzalama sertifikası gerekebilir; yoksa imzasız dağıtım olarak işaretlenecek. Bu aşamada Aşama 16'daki imza anahtarı da üretilmeli.
+
+## Aşama 17'de eklenenler
+
+- `tests/test_e2e_flows.py` (6 test): gerçek servis katmanlarıyla uçtan uca akışlar.
+  - İçerik: denetim → indirme → SHA-256 → kurulum → veritabanına yükleme → tekrar denetimde boş sonuç.
+  - İçerik: oturum yoksa denetim hiçbir istek göndermez.
+  - Uygulama: imzalı sürüm → denetim → indirme → doğrulama → sessiz kurulum; yanlış anahtarla dosya diske yazılmaz.
+  - Pencere: yeni servisler Ayarlar'a bağlanır; servis yoksa kartlar devre dışı kalır.
+- Hesap ve eşitleme için mevcut 29 test (`test_account_sync.py`) yeterli bulundu; yeni test eklenmedi.
+
+**Bilinen sınırlar (Aşama 17):**
+- Gerçek Supabase sunucusuna karşı çalışan uçtan uca test yok; ağ taklit edilir. Canlı doğrulama, içerik yüklendikten ve bir kullanıcı kaydedildikten sonra yapılmalı.
+- GitHub CI'da PostgreSQL tabanlı SQL testleri yönetici hesabında atlanıyor; bu testler yalnızca yerelde çalışıyor.
 
 ## Aşama 16'da oluşturulanlar
 
