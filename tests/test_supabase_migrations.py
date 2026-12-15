@@ -32,6 +32,19 @@ EXPECTED_TABLES = {
 
 
 # ---- ortam ----------------------------------------------------------------
+def _running_as_windows_admin() -> bool:
+    import os
+
+    if os.name != "nt":
+        return False
+    import ctypes
+
+    try:
+        return bool(ctypes.windll.shell32.IsUserAnAdmin())  # type: ignore[attr-defined]
+    except (AttributeError, OSError):
+        return False
+
+
 def _init_cluster(data_dir: Path) -> None:
     """Kümeyi C yerel ayarıyla oluşturur.
 
@@ -52,6 +65,11 @@ def _init_cluster(data_dir: Path) -> None:
 
 @pytest.fixture(scope="module")
 def pg_uri(tmp_path_factory):
+    if _running_as_windows_admin():
+        # PostgreSQL, Windows'ta yönetici hesabıyla başlatılmaz (initdb reddeder).
+        # GitHub Actions Windows çalıştırıcısı yönetici hesabıyla çalışır; bu testler
+        # yerelde (yönetici olmayan oturum) çalıştırılmalı.
+        pytest.skip("Gömülü PostgreSQL yönetici hesabında başlatılamaz (yerelde çalıştırın)")
     data_dir = tmp_path_factory.mktemp("pgdata") / "cluster"
     _init_cluster(data_dir)
     server = pgserver.get_server(data_dir, cleanup_mode="stop")
