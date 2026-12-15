@@ -4,6 +4,8 @@ Bu dosya [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/) biçimini izle
 
 ## [Unreleased]
 
+## [0.19.0] - 2026-12-15
+
 ### Eklendi
 - Başarılar ekranı: 7 başarı, gerçek ders, gramer, kelime, sınav, seri ve çalışma süresi kayıtlarına göre hesaplanır (`core/achievements.py`, `database/sqlite/achievement_stats.py`).
 - Güncellemeler sayfası: uygulama ve içerik güncellemeleri tek yerde.

@@ -2,7 +2,7 @@
 
 Bu dosya, geliştirmenin nerede kaldığını ve bir sonraki adımı kaydeder. Her aşama bitiminde güncellenir.
 
-**Son güncelleme:** 2026-12-15 · **Geçerli sürüm:** 0.18.0
+**Son güncelleme:** 2026-12-15 · **Geçerli sürüm:** 0.19.0
 
 ## Aşama durumu
 
@@ -34,7 +34,7 @@ Bu dosya, geliştirmenin nerede kaldığını ve bir sonraki adımı kaydeder. H
 - Zorunlu güncelleme kapısı: `ui/updates/mandatory_gate.py`. Açılışta arka planda denetler; zorunlu sürüm varsa pencereyi kilitler, "Şimdi güncelle" ya da "Kapat" sunar. Ağ yoksa uygulama çevrimdışı açılır.
 - İçerik paketleri: `tools/build_content_package.py` ile üretildi; `content-1.0.0` sürümü GitHub Release olarak yayında; Supabase `content_versions` tablosuna A1, A2, B1 için 1.0.0 satırları eklendi (SHA-256 değerleri eşleşiyor).
 - Yer tutucu (`PendingPage`) sayfası artık hiçbir menü öğesinde kullanılmıyor.
-- Sürüm 0.18.0 hâlâ geçerli; bu değişiklikler bir sonraki sürümde (0.19.0) EXE ve kurulum dosyası olarak yayınlanacak.
+- Bu değişiklikler 0.19.0 sürümünde EXE ve kurulum dosyası olarak yayınlandı.
 
 **Bilinen sınırlar (tamamlama turu):**
 - İçerik paketleri sürüm 1.0.0; EXE içindeki paket de 1.0.0 olduğu için istemci bu paketi indirmez (yalnızca daha yeni sürüm indirilir).

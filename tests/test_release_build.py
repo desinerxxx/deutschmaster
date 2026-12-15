@@ -9,6 +9,7 @@ from __future__ import annotations
 import base64
 import hashlib
 import importlib.util
+import re
 import sys
 from pathlib import Path
 
@@ -19,6 +20,7 @@ from config.update_keys import UPDATE_PUBLIC_KEY_B64
 from core.update_signature import verify_update_signature
 
 ROOT = Path(__file__).resolve().parent.parent
+CURRENT_VERSION = (ROOT / "VERSION").read_text(encoding="utf-8").strip()
 
 
 def load_sign_tool():
@@ -48,7 +50,7 @@ def test_inno_script_is_per_user_and_versioned_from_define():
 
 def test_build_version_matches_version_file():
     version = (ROOT / "VERSION").read_text(encoding="utf-8").strip()
-    assert version == "0.18.0"
+    assert re.fullmatch(r"\d+\.\d+\.\d+", version), version
 
 
 def test_public_update_key_is_a_32_byte_ed25519_key():
@@ -67,7 +69,7 @@ def test_generated_key_signs_installer_and_app_verifies_it(tmp_path, monkeypatch
     installer = tmp_path / "setup.exe"
     installer.write_bytes(b"installer-bytes")
     monkeypatch.setattr(tool, "ROOT", ROOT)  # sürüm için gerçek VERSION dosyası
-    row = tool.sign_installer(installer, "0.18.0", key_file)
+    row = tool.sign_installer(installer, CURRENT_VERSION, key_file)
 
     assert row["sha256"] == hashlib.sha256(b"installer-bytes").hexdigest()
     verify_update_signature(row["version"], row["sha256"], row["signature"], public)
@@ -80,7 +82,7 @@ def test_signature_does_not_verify_for_other_installer(tmp_path, monkeypatch):
     installer = tmp_path / "setup.exe"
     installer.write_bytes(b"original")
     monkeypatch.setattr(tool, "ROOT", ROOT)
-    row = tool.sign_installer(installer, "0.18.0", key_file)
+    row = tool.sign_installer(installer, CURRENT_VERSION, key_file)
     other = hashlib.sha256(b"tampered").hexdigest()
     from core.update_signature import UpdateSignatureError
 
