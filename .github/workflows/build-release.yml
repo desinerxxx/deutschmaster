@@ -76,7 +76,7 @@ jobs:
           Get-Content "installer\Output\SHA256SUMS.txt"
 
       - name: Yapıcıları yükle
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: DeutschMaster-${{ env.APP_VERSION }}
           path: |
