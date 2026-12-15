@@ -27,6 +27,7 @@ from collections.abc import Callable
 from core.account_service import AccountService
 from core.admin_service import AdminService
 from core.content_updates import ContentUpdateService
+from updater.update_service import AppUpdateService
 from core.ui_preferences import save_theme
 from core.version import read_version
 from database.sqlite.backup import BackupError, create_backup, stage_restore
@@ -71,10 +72,12 @@ class MainWindow(QMainWindow):
         content: ContentRepository | None = None,
         admin: AdminService | None = None,
         content_updates: ContentUpdateService | None = None,
+        app_updates: AppUpdateService | None = None,
     ):
         super().__init__(parent)
         self._admin = admin
         self._content_updates = content_updates
+        self._app_updates = app_updates
         self.setWindowTitle(APP_DISPLAY_NAME)
         self.resize(1280, 820)
         self.setMinimumSize(1024, 680)
@@ -160,7 +163,8 @@ class MainWindow(QMainWindow):
             page = ProfilePage(self._account, self._sync, self._remote_factory, admin=self._admin)
         elif item.key == "settings":
             goal = self._repository.get_daily_goal() if self._repository else 20
-            page = SettingsPage(self._palette.name, goal, content_updates=self._content_updates)
+            page = SettingsPage(self._palette.name, goal, content_updates=self._content_updates,
+                                app_updates=self._app_updates)
             page.theme_changed.connect(lambda name: self.apply_theme(name))
             page.daily_goal_changed.connect(self._on_goal_changed)
             page.backup_requested.connect(lambda: self._on_backup(page))

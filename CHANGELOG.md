@@ -4,6 +4,17 @@ Bu dosya [Keep a Changelog](https://keepachangelog.com/tr/1.1.0/) biçimini izle
 
 ## [Unreleased]
 
+## [0.16.0] - 2026-12-15
+
+### Eklendi
+- Uygulama (EXE) güncelleme altyapısı: `app_versions` denetimi, https indirme, SHA-256 ve Ed25519 imza doğrulaması, sessiz kurulum başlatma.
+- `core/update_signature.py`, `updater/update_service.py`, Ayarlar'da "Uygulama güncellemesi" kartı.
+- Zorunlu güncelleme işareti (`is_mandatory` ya da `minimum_version`).
+- Testler: `tests/test_app_update.py` (20), `tests/test_app_update_card.py` (2).
+
+### Not
+- Açık anahtar henüz tanımlı değil (`config/update_keys.py`); anahtar yokken güncelleme kurulmaz.
+
 ## [0.15.0] - 2026-12-15
 
 ### Eklendi

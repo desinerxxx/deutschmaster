@@ -20,6 +20,7 @@ from config.settings import THEME_DARK, THEME_LIGHT
 from core.paths import get_user_data_dir
 from core.version import read_version
 from database.sqlite.repository import GOAL_MAX, GOAL_MIN
+from ui.settings.app_update_card import AppUpdateCard
 from ui.settings.content_update_card import ContentUpdateCard
 from ui.theme import Palette
 from ui.widgets import Card, make_label
@@ -32,7 +33,7 @@ class SettingsPage(QWidget):
     restore_file_selected = Signal(str)
 
     def __init__(self, theme: str, daily_goal: int = 20, parent: QWidget | None = None,
-                 content_updates=None):
+                 content_updates=None, app_updates=None):
         super().__init__(parent)
         layout = QVBoxLayout(self)
         layout.setContentsMargins(32, 28, 32, 28)
@@ -89,6 +90,7 @@ class SettingsPage(QWidget):
         ))
         layout.addWidget(backup_card)
         layout.addWidget(ContentUpdateCard(content_updates))
+        layout.addWidget(AppUpdateCard(app_updates))
 
         # Uygulama bilgisi
         about = Card("Uygulama bilgisi")

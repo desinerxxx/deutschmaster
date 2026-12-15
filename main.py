@@ -18,6 +18,7 @@ from core.account_service import AccountService
 from core.admin_service import AdminService
 from core.content_paths import resolve_level_dir
 from core.content_updates import ContentUpdateService
+from updater.update_service import AppUpdateService
 from core.logging_setup import configure_logging
 from core.paths import get_database_path, get_user_data_dir
 from core.session_store import KeyringSessionStore
@@ -85,6 +86,7 @@ def main(argv: list[str] | None = None) -> int:
     app.setStyle("Fusion")
 
     admin = AdminService(client, account) if client is not None and account is not None else None
+    app_updates = AppUpdateService(client) if client is not None else None
     content_updates = (ContentUpdateService(client, account, session_factory)
                        if client is not None and account is not None else None)
     window = MainWindow(
@@ -96,6 +98,7 @@ def main(argv: list[str] | None = None) -> int:
         content=content,
         admin=admin,
         content_updates=content_updates,
+        app_updates=app_updates,
     )
     try:
         if SMOKE_FLAG in args:

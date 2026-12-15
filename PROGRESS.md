@@ -2,7 +2,7 @@
 
 Bu dosya, geliştirmenin nerede kaldığını ve bir sonraki adımı kaydeder. Her aşama bitiminde güncellenir.
 
-**Son güncelleme:** 2026-12-15 · **Geçerli sürüm:** 0.15.0
+**Son güncelleme:** 2026-12-15 · **Geçerli sürüm:** 0.16.0
 
 ## Aşama durumu
 
@@ -23,7 +23,7 @@ Bu dosya, geliştirmenin nerede kaldığını ve bir sonraki adımı kaydeder. H
 | 13 | Yönetici paneli | ✅ Tamamlandı (242 test geçti, SQL testleri gerçek PostgreSQL'de geçti, duman testi OK; canlı Supabase'de doğrulanmadı) |
 | 14 | İçerik güncelleme sistemi | ✅ Tamamlandı (267 test geçti, duman testi OK; canlı sunucuda denetlenmedi) |
 | 15 | GitHub ve GitHub Actions (`.github/workflows/`) | ✅ Tamamlandı (276 test geçti; depo bağlantısı kurulmadı, iş akışları yerelde doğrulanmadı) |
-| 16 | Otomatik EXE güncelleme sistemi | Bekliyor |
+| 16 | Otomatik EXE güncelleme sistemi | ✅ Tamamlandı (298 test geçti; imza anahtarı henüz üretilmedi, gerçek güncelleme denenmedi) |
 | 17 | Testler | Bekliyor |
 | 18 | Windows EXE ve Setup (`installer/`) | Bekliyor |
 
@@ -177,7 +177,22 @@ Bu girdiler gelmeden Supabase bağlantısı kurulduğu iddia edilmeyecek.
 
 ## Sonraki adım
 
-**Aşama 16:** Otomatik EXE güncellemesi. Güncelleme paketinin dijital imzası için bir anahtar gerekecek; bu anahtar yalnızca geliştiricide olmalı ve depoya girmemeli.
+**Aşama 17:** Testler. Mevcut testler gözden geçirilip eksik kalan uçtan uca akışlar (kayıt/giriş, eşitleme, içerik ve uygulama güncellemesi) tamamlanacak.
+
+## Aşama 16'da oluşturulanlar
+
+- `core/update_signature.py`: Ed25519 imza doğrulaması. İmzalanan mesaj `"<sürüm>|<sha256>"`; sürüm ya da içerik değişirse doğrulama başarısız olur.
+- `config/update_keys.py`: açık anahtar alanı. Değer **None**; anahtar üretilene kadar güncelleme hiçbir koşulda kurulmaz. Özel anahtar depoya ve uygulamaya girmez.
+- `updater/update_service.py` (`AppUpdateService`): `app_versions` tablosundan daha yeni sürümü seçer (düşürme yok), zorunlu güncellemeyi (`is_mandatory` ya da `minimum_version`) işaretler, https indirir, SHA-256 ve imzayı doğrular, dosyayı yalnızca her iki kontrolden sonra kullanıcı klasörüne yazar. Kurulum sessiz modda (`/VERYSILENT`) başlatılır.
+- `ui/settings/app_update_card.py`: Ayarlar'da denetle ve indir-kur kartı; kurulum başlayınca uygulama kapanır.
+- `requirements.txt`: `cryptography>=42`.
+- Testler: `tests/test_app_update.py` (20), `tests/test_app_update_card.py` (2).
+
+**Bilinen sınırlar (Aşama 16):**
+- İmza anahtar çifti henüz üretilmedi. Üretilip açık anahtar `config/update_keys.py` içine yazılınca etkinleşir; özel anahtar geliştiricide kalmalı.
+- Zorunlu güncelleme şu an yalnızca Ayarlar'da bildirilir; açılışta engelleyen bir pencere yok.
+- Kurulum dosyası henüz yok (Inno Setup, Aşama 18). Gerçek kurulum akışı o aşamada denenecek.
+- `release-check.yml` EXE üretmiyor; imzalı kurulum dosyası üretimi Aşama 18'de.
 
 ## Aşama 15'te oluşturulanlar
 
