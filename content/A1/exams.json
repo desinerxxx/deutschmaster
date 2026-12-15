@@ -1,0 +1,23 @@
+{
+  "level": "A1",
+  "package_version": 1,
+  "exams": [
+    {
+      "title": "A1 Seviye Sınavı",
+      "description": "Selamlaşma, tanışma, sayılar, temel fiiller ve artikeller. Geçme puanı 60.",
+      "passing_score": 60,
+      "questions": [
+        {"question": "Ich ___ Student.", "options": ["bin", "bist", "ist"], "answer": 0, "explanation": "'ich' ile 'sein' fiilinin çekimi 'bin' olur."},
+        {"question": "Du ___ aus der Türkei.", "options": ["bin", "bist", "ist"], "answer": 1, "explanation": "'du' ile 'sein' fiilinin çekimi 'bist' olur."},
+        {"question": "Er ___ in Berlin.", "options": ["wohne", "wohnt", "wohnen"], "answer": 1, "explanation": "'er' çekiminde fiile -t eklenir: er wohnt."},
+        {"question": "___ Kind spielt im Garten.", "options": ["Der", "Die", "Das"], "answer": 2, "explanation": "Kind sözcüğü nötr (das) bir isimdir."},
+        {"question": "Wie spät ist es? – Es ist ___ Uhr.", "options": ["zehn", "zehnt", "zehne"], "answer": 0, "explanation": "Saat, sayının temel biçimiyle söylenir: zehn Uhr."},
+        {"question": "Welche Zahl ist 'fünfzehn'?", "options": ["15", "50", "5"], "answer": 0, "explanation": "fünfzehn sayısı 15'tir."},
+        {"question": "Am Abend sagt man:", "options": ["Guten Morgen", "Guten Abend", "Gute Nacht zur Begrüßung"], "answer": 1, "explanation": "Akşam selamlaşması 'Guten Abend' dir."},
+        {"question": "Wir ___ Deutsch.", "options": ["lernt", "lernen", "lerne"], "answer": 1, "explanation": "'wir' çekiminde fiil -en ile biter: lernen."},
+        {"question": "Ich habe ___ Bruder.", "options": ["ein", "einen", "eine"], "answer": 1, "explanation": "Akkusativ'de eril 'ein' sözcüğü 'einen' olur."},
+        {"question": "Das Haus ist sehr ___.", "options": ["groß", "großen", "große"], "answer": 0, "explanation": "'ist' den sonra sıfat çekimsiz kullanılır: groß."}
+      ]
+    }
+  ]
+}

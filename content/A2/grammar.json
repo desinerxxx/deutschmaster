@@ -1,0 +1,158 @@
+{
+  "level": "A2",
+  "package_version": 1,
+  "topics": [
+    {
+      "order_number": 1,
+      "title": "Perfekt mit haben",
+      "explanation": "Perfekt, konuşmada geçmiş olayları anlatır. Kalıp: haben (çekimli) + Partizip II. Düzenli fiillerde Partizip II ge- ... -t ile kurulur (machen → gemacht); düzensiz fiillerde genellikle ge- ... -en (essen → gegessen). Partizip II cümlenin sonuna gider.",
+      "examples": [
+        {"de": "Ich habe Pizza gegessen.", "tr": "Pizza yedim."},
+        {"de": "Wir haben lange gewartet.", "tr": "Uzun süre bekledik."},
+        {"de": "Hast du das Buch gelesen?", "tr": "Kitabı okudun mu?"}
+      ],
+      "common_mistakes": [
+        "Partizip II cümlenin sonunda durur: Ich habe ein Buch gelesen (Ich habe gelesen ein Buch değil).",
+        "Düzensiz fiilleri ezberleyin: sehen → gesehen, schreiben → geschrieben."
+      ],
+      "exercises": [
+        {"question": "Ich ___ einen Brief geschrieben.", "options": ["habe", "bin", "hat"], "answer": 0, "explanation": "schreiben, haben ile Perfekt yapar: ich habe."},
+        {"question": "Partizip II: trinken → ?", "options": ["getrunken", "getrinkt", "trinkt"], "answer": 0, "explanation": "trinken → getrunken."},
+        {"question": "Sie hat den Film ___. (sehen)", "options": ["gesehen", "gesieht", "gesehent"], "answer": 0, "explanation": "sehen → gesehen."}
+      ]
+    },
+    {
+      "order_number": 2,
+      "title": "Perfekt mit sein",
+      "explanation": "Yer değiştirme (gehen, fahren, kommen, fliegen) ve durum değişikliği (werden, bleiben, sein) fiilleri Perfekt'i sein ile kurar: ich bin gegangen, sie ist geblieben.",
+      "examples": [
+        {"de": "Ich bin gestern nach Hause gegangen.", "tr": "Dün eve yürüdüm."},
+        {"de": "Er ist um acht Uhr gekommen.", "tr": "Saat sekizde geldi."},
+        {"de": "Wir sind drei Tage in Antalya geblieben.", "tr": "Antalya'da üç gün kaldık."}
+      ],
+      "common_mistakes": [
+        "haben ile sein karıştırılmamalı: Ich habe gegessen, aber Ich bin gefahren.",
+        "sein fiilinin Partizip II'si gewesen'dir: Es ist schön gewesen."
+      ],
+      "exercises": [
+        {"question": "Wir ___ mit dem Bus gefahren.", "options": ["sind", "haben", "hat"], "answer": 0, "explanation": "fahren, sein ile Perfekt yapar: wir sind."},
+        {"question": "Er ___ um zehn Uhr angekommen.", "options": ["ist", "hat", "sind"], "answer": 0, "explanation": "ankommen bir yer değiştirme fiilidir: er ist."},
+        {"question": "Ich bin zu Hause ___. (bleiben)", "options": ["geblieben", "gebleibt", "bleiben"], "answer": 0, "explanation": "bleiben → geblieben, sein ile."}
+      ]
+    },
+    {
+      "order_number": 3,
+      "title": "Modalverben: können, dürfen, müssen, sollen",
+      "explanation": "Modal fiiller yetenek (können), izin (dürfen), zorunluluk (müssen) ve tavsiye (sollen) bildirir. Modal fiil çekimlenir ve cümlenin 2. sırasında durur; anlam fiili yalın hâlde cümlenin sonuna gider. Bu yapıya Satzklammer (cümle parantezi) denir.",
+      "examples": [
+        {"de": "Ich kann gut Deutsch sprechen.", "tr": "İyi Almanca konuşabilirim."},
+        {"de": "Du musst heute lernen.", "tr": "Bugün çalışmak zorundasın."},
+        {"de": "Man darf hier nicht fotografieren.", "tr": "Burada fotoğraf çekmek yasak."}
+      ],
+      "common_mistakes": [
+        "Anlam fiili yalın hâlde kalır ve sona gider: Ich muss arbeiten (Ich muss arbeite değil).",
+        "nicht müssen (gerek yok) ile nicht dürfen (yasak) farklıdır."
+      ],
+      "exercises": [
+        {"question": "Ich ___ morgen früh kommen. (zorunluluk)", "options": ["muss", "darf", "kann"], "answer": 0, "explanation": "ich ile müssen → muss."},
+        {"question": "Modal fiilli bir cümlede anlam fiili nerede durur?", "options": ["Cümlenin sonunda", "Cümlenin başında", "Modal fiilin önünde"], "answer": 0, "explanation": "Modal fiil ikinci sıradadır, anlam fiili sonda durur."},
+        {"question": "„Du ___ hier nicht rauchen.“ (yasak)", "options": ["darfst", "musst", "kannst"], "answer": 0, "explanation": "Yasak için dürfen kullanılır: du darfst."}
+      ]
+    },
+    {
+      "order_number": 4,
+      "title": "Dativ: Artikel, Pronomen und Verben",
+      "explanation": "Dativ, dolaylı nesneyi gösterir ('kime?'). Belirli artikel: der → dem, die → der, das → dem, çoğul die → den (+n). Kişi zamirleri: ich → mir, du → dir, er/es → ihm, sie → ihr, wir → uns, ihr → euch, sie → ihnen, Sie → Ihnen. Bazı fiiller datif ister: helfen, gefallen, gehören, danken.",
+      "examples": [
+        {"de": "Ich helfe dir.", "tr": "Sana yardım ediyorum."},
+        {"de": "Das Buch gehört dem Lehrer.", "tr": "Kitap öğretmene ait."},
+        {"de": "Das Kleid gefällt mir.", "tr": "Elbise bana hoşuma gidiyor."}
+      ],
+      "common_mistakes": [
+        "gefallen fiilinde özne 'beğenilen şey', nesne ise 'kişi'dir: Das gefällt mir (Ich gefalle das değil).",
+        "Çoğul dativte isme -n eklenir: den Kindern."
+      ],
+      "exercises": [
+        {"question": "Ich helfe ___. (sen)", "options": ["dir", "dich", "du"], "answer": 0, "explanation": "helfen datif ister: du → dir."},
+        {"question": "Das Buch gehört ___ Frau. (die Frau)", "options": ["der", "die", "den"], "answer": 0, "explanation": "gehören datif ister; dişil isimde der kullanılır."},
+        {"question": "Das Auto gehört ___. (ben)", "options": ["mir", "mich", "ich"], "answer": 0, "explanation": "ich'in dativi mir'dir."}
+      ]
+    },
+    {
+      "order_number": 5,
+      "title": "Präpositionen mit Dativ",
+      "explanation": "Bazı edatlar her zaman datif ister: mit (ile), nach (sonra / -e doğru), bei (yanında / -da), von (-den), zu (-e), aus (-den), seit (-den beri). Örnek: mit dem Bus, bei meiner Mutter, zum Arzt, zur Schule, aus der Türkei.",
+      "examples": [
+        {"de": "Ich fahre mit dem Bus.", "tr": "Otobüsle gidiyorum."},
+        {"de": "Wir essen bei meiner Mutter.", "tr": "Annemin yanında yemek yiyoruz."},
+        {"de": "Ich gehe zum Arzt.", "tr": "Doktora gidiyorum."}
+      ],
+      "common_mistakes": [
+        "zu + dem = zum, zu + der = zur kısaltmaları kullanılır.",
+        "nach ülke veya şehir adlarıyla artikelsiz kullanılır: nach Berlin, nach Hause."
+      ],
+      "exercises": [
+        {"question": "Ich fahre mit ___ Zug. (der Zug)", "options": ["dem", "den", "der"], "answer": 0, "explanation": "mit datif ister; eril isimde dem kullanılır."},
+        {"question": "Ich gehe ___ Schule. (die Schule)", "options": ["zur", "zum", "zu die"], "answer": 0, "explanation": "zu + der = zur."},
+        {"question": "Er kommt ___ Italien. (ülke adı, aus)", "options": ["aus", "nach", "bei"], "answer": 0, "explanation": "aus, -den anlamında ve datif ister; ülke isimlerinde aus kullanılır."}
+      ]
+    },
+    {
+      "order_number": 6,
+      "title": "Komparativ und Superlativ",
+      "explanation": "Karşılaştırma için -er eklenir (schneller, größer), en üstünlük için am ... -sten kalıbı kullanılır (am schnellsten). Düzensizler: gut → besser → am besten, viel → mehr → am meisten. 'Kadar' için so ... wie, 'den' için als kullanılır.",
+      "examples": [
+        {"de": "Der Bus ist schneller als das Fahrrad.", "tr": "Otobüs bisikletten daha hızlıdır."},
+        {"de": "Ich bin so alt wie du.", "tr": "Senin kadar yaşındayım."},
+        {"de": "Das ist der beste Film.", "tr": "Bu en iyi film."}
+      ],
+      "common_mistakes": [
+        "als ile wie karıştırılmamalı: größer als (daha büyük olan), so groß wie (kadar büyük).",
+        "Superlativte önünde artikel varsa das beste, artikel yoksa am besten kullanılır."
+      ],
+      "exercises": [
+        {"question": "Dieses Buch ist ___ als das andere. (interessant)", "options": ["interessanter", "am interessantesten", "interessant wie"], "answer": 0, "explanation": "Karşılaştırmada -er eklenir."},
+        {"question": "gut → ?", "options": ["besser", "guter", "gutest"], "answer": 0, "explanation": "gut için karşılaştırma besser'dir."},
+        {"question": "Ich bin ___ wie mein Bruder. (groß, eşitlik)", "options": ["so groß", "größer", "am größten"], "answer": 0, "explanation": "Eşitlik için so ... wie kullanılır."}
+      ]
+    },
+    {
+      "order_number": 7,
+      "title": "Nebensatz mit weil",
+      "explanation": "weil (çünkü) ile başlayan yan cümlede çekimli fiil cümlenin sonuna gider. Yan cümle virgülle ayrılır. Ana cümle ile yan cümle yer değiştirebilir; o zaman yan cümle başa gelir ve ana cümlenin fiili özneden önce gelir.",
+      "examples": [
+        {"de": "Ich bleibe zu Hause, weil ich krank bin.", "tr": "Hastayım, bu yüzden evde kalıyorum."},
+        {"de": "Weil es regnet, nehme ich den Bus.", "tr": "Yağmur yağdığı için otobüse binerim."},
+        {"de": "Er lernt Deutsch, weil er in Wien arbeitet.", "tr": "Viyana'da çalıştığı için Almanca öğreniyor."}
+      ],
+      "common_mistakes": [
+        "weil'den sonra fiil sona gider: weil ich keine Zeit habe.",
+        "Yan cümle başa gelirse ana cümlenin fiili özneden önce gelir: Weil ich krank bin, bleibe ich zu Hause."
+      ],
+      "exercises": [
+        {"question": "Ich komme nicht, weil ich ___ habe. (keine Zeit)", "options": ["keine Zeit", "habe keine Zeit", "Zeit keine"], "answer": 0, "explanation": "Doğru cümle: weil ich keine Zeit habe. Çekimli fiil (habe) yan cümlenin sonunda durur."},
+        {"question": "Ich bleibe zu Hause, weil ___ krank ___. (ich, bin)", "options": ["ich ... bin", "bin ich ...", "ich bin ..."], "answer": 0, "explanation": "weil sonrası çekimli fiil sona gider: ich ... bin."},
+        {"question": "Weil es kalt ist, ___ ich einen Mantel. (anziehen)", "options": ["ziehe", "anziehe", "zieh"], "answer": 0, "explanation": "Yan cümle başa gelince ana cümlenin fiili ikinci sırada durur: ziehe ... an."}
+      ]
+    },
+    {
+      "order_number": 8,
+      "title": "Konjunktionen: und, aber, oder, denn",
+      "explanation": "Bu bağlaçlar iki ana cümleyi birleştirir ve cümle yapısını değiştirmez: und (ve), aber (ama), oder (veya), denn (çünkü). Bağlaçtan sonra cümle normal sırayla devam eder: Ich bleibe hier, denn ich habe keine Zeit.",
+      "examples": [
+        {"de": "Ich lerne Deutsch und ich arbeite.", "tr": "Almanca öğreniyorum ve çalışıyorum."},
+        {"de": "Ich möchte Tee, aber er ist kalt.", "tr": "Çay istiyorum ama soğuk."},
+        {"de": "Kommst du mit oder bleibst du hier?", "tr": "Benimle geliyor musun, yoksa burada mı kalıyorsun?"}
+      ],
+      "common_mistakes": [
+        "denn ile weil karıştırılmamalı: denn ana cümlede kullanılır ve fiil ikinci sırada kalır; weil'de fiil sona gider.",
+        "Ana cümle bağlaçlarından sonra özne ile fiil yer değiştirmez: Ich komme, aber ich habe Zeit."
+      ],
+      "exercises": [
+        {"question": "Ich bleibe hier, ___ ich bin müde. (çünkü)", "options": ["denn", "weil", "oder"], "answer": 0, "explanation": "denn, ana cümlede 'çünkü' anlamı verir; fiil ikinci sırada kalır."},
+        {"question": "Tee ___ Kaffee? (veya)", "options": ["oder", "aber", "denn"], "answer": 0, "explanation": "oder, veya anlamındadır."},
+        {"question": "Das ist teuer, ___ gut. (ama)", "options": ["aber", "und", "oder"], "answer": 0, "explanation": "aber, ama anlamındadır."}
+      ]
+    }
+  ]
+}

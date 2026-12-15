@@ -1,0 +1,30 @@
+{
+  "level": "A1",
+  "package_version": 1,
+  "words": [
+    {"german_word": "Vater", "article": "der", "plural": "Väter", "word_type": "Nomen", "turkish_meaning": "baba", "example_sentence": "Mein Vater arbeitet in einer Bank.", "example_translation": "Babam bir bankada çalışıyor.", "category": "Günlük yaşam"},
+    {"german_word": "Mutter", "article": "die", "plural": "Mütter", "word_type": "Nomen", "turkish_meaning": "anne", "example_sentence": "Meine Mutter kocht gern.", "example_translation": "Annem yemek pişirmeyi sever.", "category": "Günlük yaşam"},
+    {"german_word": "Kind", "article": "das", "plural": "Kinder", "word_type": "Nomen", "turkish_meaning": "çocuk", "example_sentence": "Das Kind spielt im Garten.", "example_translation": "Çocuk bahçede oynuyor.", "category": "Günlük yaşam"},
+    {"german_word": "Tisch", "article": "der", "plural": "Tische", "word_type": "Nomen", "turkish_meaning": "masa", "example_sentence": "Der Tisch ist groß.", "example_translation": "Masa büyük.", "category": "Günlük yaşam"},
+    {"german_word": "Buch", "article": "das", "plural": "Bücher", "word_type": "Nomen", "turkish_meaning": "kitap", "example_sentence": "Ich lese ein interessantes Buch.", "example_translation": "İlginç bir kitap okuyorum.", "category": "Eğitim"},
+    {"german_word": "Stadt", "article": "die", "plural": "Städte", "word_type": "Nomen", "turkish_meaning": "şehir", "example_sentence": "Berlin ist eine große Stadt.", "example_translation": "Berlin büyük bir şehir.", "category": "Seyahat"},
+    {"german_word": "Bahnhof", "article": "der", "plural": "Bahnhöfe", "word_type": "Nomen", "turkish_meaning": "tren istasyonu", "example_sentence": "Der Bahnhof ist dort drüben.", "example_translation": "Tren istasyonu tam orada.", "category": "Seyahat"},
+    {"german_word": "Brot", "article": "das", "plural": "Brote", "word_type": "Nomen", "turkish_meaning": "ekmek", "example_sentence": "Ich kaufe frisches Brot.", "example_translation": "Taze ekmek alıyorum.", "category": "Yemek"},
+    {"german_word": "Bus", "article": "der", "plural": "Busse", "word_type": "Nomen", "turkish_meaning": "otobüs", "example_sentence": "Der Bus kommt um acht.", "example_translation": "Otobüs sekizde geliyor.", "category": "Seyahat"},
+    {"german_word": "Apotheke", "article": "die", "plural": "Apotheken", "word_type": "Nomen", "turkish_meaning": "eczane", "example_sentence": "Die Apotheke ist neben der Bank.", "example_translation": "Eczane bankanın yanında.", "category": "Sağlık"},
+    {"german_word": "sein", "article": null, "plural": null, "word_type": "Verb", "turkish_meaning": "olmak", "example_sentence": "Ich bin müde.", "example_translation": "Yorgunum.", "category": "Günlük yaşam"},
+    {"german_word": "haben", "article": null, "plural": null, "word_type": "Verb", "turkish_meaning": "sahip olmak", "example_sentence": "Wir haben einen Hund.", "example_translation": "Bir köpeğimiz var.", "category": "Günlük yaşam"},
+    {"german_word": "machen", "article": null, "plural": null, "word_type": "Verb", "turkish_meaning": "yapmak", "example_sentence": "Was machst du heute?", "example_translation": "Bugün ne yapıyorsun?", "category": "Günlük yaşam"},
+    {"german_word": "gehen", "article": null, "plural": null, "word_type": "Verb", "turkish_meaning": "gitmek, yürümek", "example_sentence": "Wir gehen ins Kino.", "example_translation": "Sinemaya gidiyoruz.", "category": "Seyahat"},
+    {"german_word": "kommen", "article": null, "plural": null, "word_type": "Verb", "turkish_meaning": "gelmek", "example_sentence": "Kommst du morgen?", "example_translation": "Yarın geliyor musun?", "category": "Günlük yaşam"},
+    {"german_word": "lernen", "article": null, "plural": null, "word_type": "Verb", "turkish_meaning": "öğrenmek", "example_sentence": "Ich lerne jeden Tag Deutsch.", "example_translation": "Her gün Almanca öğreniyorum.", "category": "Eğitim"},
+    {"german_word": "groß", "article": null, "plural": null, "word_type": "Adjektiv", "turkish_meaning": "büyük", "example_sentence": "Das Haus ist sehr groß.", "example_translation": "Ev çok büyük.", "category": "Günlük yaşam"},
+    {"german_word": "klein", "article": null, "plural": null, "word_type": "Adjektiv", "turkish_meaning": "küçük", "example_sentence": "Die Wohnung ist klein.", "example_translation": "Daire küçük.", "category": "Günlük yaşam"},
+    {"german_word": "gut", "article": null, "plural": null, "word_type": "Adjektiv", "turkish_meaning": "iyi", "example_sentence": "Das Essen ist gut.", "example_translation": "Yemek iyi.", "category": "Yemek"},
+    {"german_word": "schön", "article": null, "plural": null, "word_type": "Adjektiv", "turkish_meaning": "güzel", "example_sentence": "Das Wetter ist heute schön.", "example_translation": "Bugün hava güzel.", "category": "Günlük yaşam"},
+    {"german_word": "Guten Tag", "article": null, "plural": null, "word_type": "Ausdruck", "turkish_meaning": "iyi günler", "example_sentence": "Guten Tag, Herr Müller!", "example_translation": "İyi günler, Bay Müller!", "category": "Günlük yaşam"},
+    {"german_word": "Danke", "article": null, "plural": null, "word_type": "Ausdruck", "turkish_meaning": "teşekkürler", "example_sentence": "Danke für die Hilfe.", "example_translation": "Yardım için teşekkürler.", "category": "Günlük yaşam"},
+    {"german_word": "Bitte", "article": null, "plural": null, "word_type": "Ausdruck", "turkish_meaning": "lütfen, buyurun", "example_sentence": "Ein Kaffee, bitte.", "example_translation": "Bir kahve, lütfen.", "category": "Yemek"},
+    {"german_word": "Auf Wiedersehen", "article": null, "plural": null, "word_type": "Ausdruck", "turkish_meaning": "görüşmek üzere", "example_sentence": "Auf Wiedersehen, bis morgen!", "example_translation": "Görüşmek üzere, yarına kadar!", "category": "Günlük yaşam"}
+  ]
+}

@@ -1,0 +1,1 @@
+"""Dinleme ve konuşma ekranı."""

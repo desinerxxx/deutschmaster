@@ -1,0 +1,158 @@
+{
+  "level": "A1",
+  "package_version": 1,
+  "topics": [
+    {
+      "order_number": 1,
+      "title": "Kişi zamirleri",
+      "explanation": "Almancada fiil, kime ait olduğuna göre çekimlenir. Kişi zamirleri: ich (ben), du (sen), er / sie / es (o), wir (biz), ihr (siz, samimi çoğul), sie (onlar) ve Sie (siz, resmi; her zaman büyük harfle yazılır).",
+      "examples": [
+        {"de": "Ich komme aus der Türkei.", "tr": "Türkiye'denim."},
+        {"de": "Sie wohnt in Berlin.", "tr": "O (kadın) Berlin'de yaşıyor."},
+        {"de": "Wie heißen Sie?", "tr": "Adınız ne?"}
+      ],
+      "common_mistakes": [
+        "sie kelimesi; o (kadın), onlar ve resmi siz anlamına gelebilir. Anlam cümleden anlaşılır.",
+        "Resmi Sie her zaman büyük harfle yazılır; samimi sie küçük harfle yazılır."
+      ],
+      "exercises": [
+        {"question": "___ heiße Anna. cümlesinde boşluğa hangi zamir gelir?", "options": ["Ich", "Du", "Wir"], "answer": 0, "explanation": "Kendinden söz eden kişi ich'tir."},
+        {"question": "Wie heißen ___? (resmi hitapla) boşluğa ne gelir?", "options": ["Sie", "sie", "du"], "answer": 0, "explanation": "Resmi hitapta Sie kullanılır."},
+        {"question": "Ali und ich sind Freunde. Bizim için: ___ sind Freunde.", "options": ["Wir", "Ihr", "Sie"], "answer": 0, "explanation": "Kendinizi de kapsayan çoğul biz, wir'dir."}
+      ]
+    },
+    {
+      "order_number": 2,
+      "title": "sein ve haben fiilleri",
+      "explanation": "sein (olmak) ve haben (sahip olmak) en sık kullanılan düzensiz fiillerdir. sein: ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind. haben: ich habe, du hast, er/sie/es hat, wir haben, ihr habt, sie/Sie haben.",
+      "examples": [
+        {"de": "Ich bin Student.", "tr": "Ben öğrenciyim."},
+        {"de": "Du hast einen Bruder.", "tr": "Bir erkek kardeşin var."},
+        {"de": "Wir sind müde.", "tr": "Yorgunuz."}
+      ],
+      "common_mistakes": [
+        "du ile çekimlenen biçimde -st eki gelir: du bist, du hast.",
+        "sein ve haben karıştırılmamalı: Ich bin Lehrer doğrudur; sein yerine haben kullanılmaz."
+      ],
+      "exercises": [
+        {"question": "Er ___ Arzt. (sein)", "options": ["ist", "bist", "sind"], "answer": 0, "explanation": "er ile sein fiili ist olur."},
+        {"question": "Ihr ___ einen Hund. (haben)", "options": ["habt", "habe", "hat"], "answer": 0, "explanation": "ihr ile haben fiili habt olur."},
+        {"question": "Du ___ müde. (sein)", "options": ["bist", "bin", "ist"], "answer": 0, "explanation": "du ile sein fiili bist olur."}
+      ]
+    },
+    {
+      "order_number": 3,
+      "title": "Düzenli fiiller (Präsens)",
+      "explanation": "Düzenli fiiller kökünden çekimlenir: ich -e, du -st, er/sie/es -t, wir -en, ihr -t, sie/Sie -en. Kök t veya d ile bitiyorsa du, er ve ihr çekimlerinde araya -e- gelir: du arbeitest, er arbeitet.",
+      "examples": [
+        {"de": "Ich lerne Deutsch.", "tr": "Almanca öğreniyorum."},
+        {"de": "Du wohnst in Istanbul.", "tr": "İstanbul'da yaşıyorsun."},
+        {"de": "Wir machen heute Hausaufgaben.", "tr": "Bugün ev ödevi yapıyoruz."}
+      ],
+      "common_mistakes": [
+        "arbeiten gibi t ile biten fiillerde e eklenmesini unutmayın: er arbeitet, du arbeitest.",
+        "Çoğulda sie ile çekim -en alır: sie lernen."
+      ],
+      "exercises": [
+        {"question": "Ich ___ Deutsch. (lernen)", "options": ["lerne", "lernst", "lernt"], "answer": 0, "explanation": "ich ile çekim -e alır."},
+        {"question": "Du ___ in Ankara. (wohnen)", "options": ["wohnst", "wohnt", "wohnen"], "answer": 0, "explanation": "du ile çekim -st alır."},
+        {"question": "Er ___ im Büro. (arbeiten)", "options": ["arbeitet", "arbeitst", "arbeiten"], "answer": 0, "explanation": "arbeiten kökü t ile biter; er arbeitet."}
+      ]
+    },
+    {
+      "order_number": 4,
+      "title": "Artikeller: der, die, das ve ein, eine",
+      "explanation": "Her isim bir artikelle öğrenilir: der (eril), die (dişil), das (nötr). Belirsiz artikel: ein (eril ve nötr), eine (dişil). Örnek: der Tisch, die Lampe, das Buch.",
+      "examples": [
+        {"de": "Das ist ein Buch.", "tr": "Bu bir kitap."},
+        {"de": "Der Tisch ist groß.", "tr": "Masa büyük."},
+        {"de": "Ich habe eine Katze.", "tr": "Bir kedim var."}
+      ],
+      "common_mistakes": [
+        "İsimleri artikelsiz ezberlemeyin: Tisch değil der Tisch öğrenin.",
+        "Dişil isimlerde ein değil eine kullanılır: eine Katze."
+      ],
+      "exercises": [
+        {"question": "___ Lampe ist neu.", "options": ["Die", "Der", "Das"], "answer": 0, "explanation": "die Lampe dişildir."},
+        {"question": "Ich habe ___ Auto. (das Auto nötrdür)", "options": ["ein", "eine", "einen"], "answer": 0, "explanation": "Nötr isimlerde ein kullanılır."},
+        {"question": "___ Kind spielt.", "options": ["Das", "Der", "Die"], "answer": 0, "explanation": "das Kind nötrdür."}
+      ]
+    },
+    {
+      "order_number": 5,
+      "title": "Olumsuzluk: nicht ve kein",
+      "explanation": "nicht, fiili veya sıfatı olumsuz yapar: Ich komme nicht. kein / keine ise isimle birlikte hiç ... yok anlamını verir: Ich habe keinen Hund. (Hiç köpeğim yok.)",
+      "examples": [
+        {"de": "Das ist nicht mein Buch.", "tr": "Bu benim kitabım değil."},
+        {"de": "Ich habe keine Zeit.", "tr": "Hiç vaktim yok."},
+        {"de": "Er spricht nicht gut Deutsch.", "tr": "İyi Almanca konuşmuyor."}
+      ],
+      "common_mistakes": [
+        "Eşya veya isim için kein, fiil için nicht kullanılır: Ich habe kein Auto doğrudur; Ich habe nicht Auto yanlıştır.",
+        "kein isimle birlikte çekimlenir: keine (dişil), keinen (eril akkusatif)."
+      ],
+      "exercises": [
+        {"question": "Ich habe ___ Zeit.", "options": ["keine", "nicht", "kein"], "answer": 0, "explanation": "die Zeit dişildir; keine kullanılır."},
+        {"question": "Er kommt ___. (gelmiyor)", "options": ["nicht", "kein", "keine"], "answer": 0, "explanation": "Fiili olumsuz yapmak için nicht kullanılır."},
+        {"question": "Wir haben ___ Hund.", "options": ["keinen", "nicht", "keine"], "answer": 0, "explanation": "der Hund eril isimdir; akkusatifte keinen olur."}
+      ]
+    },
+    {
+      "order_number": 6,
+      "title": "Soru kelimeleri (W-Fragen)",
+      "explanation": "Soru kelimeleri cümlenin başına gelir ve çekimli fiil ikinci sırada kalır: Wo wohnst du? Temel soru kelimeleri: wer (kim), was (ne), wo (nerede), wohin (nereye), woher (nereden), wie (nasıl), wann (ne zaman), warum (neden).",
+      "examples": [
+        {"de": "Woher kommst du?", "tr": "Nerelisin?"},
+        {"de": "Wann beginnt der Kurs?", "tr": "Kurs ne zaman başlıyor?"},
+        {"de": "Warum lernst du Deutsch?", "tr": "Neden Almanca öğreniyorsun?"}
+      ],
+      "common_mistakes": [
+        "Soru kelimesinden sonra fiil ikinci sırada kalır: Wo bist du? doğrudur; Wo ist du? yanlıştır.",
+        "wo (nerede) ile wohin (nereye) karıştırılmamalı."
+      ],
+      "exercises": [
+        {"question": "___ wohnst du? (Nerede yaşıyorsun?)", "options": ["Wo", "Woher", "Wer"], "answer": 0, "explanation": "wo, nerede demektir."},
+        {"question": "___ heißt du? (Adın ne?)", "options": ["Wie", "Wo", "Was"], "answer": 0, "explanation": "Wie heißt du? adını sormanın kalıbıdır."},
+        {"question": "___ kommst du? (Nerelisin?)", "options": ["Woher", "Wohin", "Wann"], "answer": 0, "explanation": "woher, nereden anlamındadır."}
+      ]
+    },
+    {
+      "order_number": 7,
+      "title": "Sahiplik: mein ve dein",
+      "explanation": "mein (benim) ve dein (senin) isimden önce gelir ve isme göre çekimlenir. Eril ve nötr isimlerle mein / dein, dişil ve çoğul isimlerle meine / deine kullanılır.",
+      "examples": [
+        {"de": "Mein Vater ist Lehrer.", "tr": "Babam öğretmen."},
+        {"de": "Meine Eltern wohnen in Bursa.", "tr": "Anne-babam Bursa'da yaşıyor."},
+        {"de": "Wie ist dein Name?", "tr": "Senin adın ne?"}
+      ],
+      "common_mistakes": [
+        "Çoğulda meine kullanılır: meine Kinder doğrudur; mein Kinder yanlıştır.",
+        "mein eril ve nötrde değişmez: mein Vater, mein Buch."
+      ],
+      "exercises": [
+        {"question": "___ Schwester ist Ärztin.", "options": ["Meine", "Mein", "Meinen"], "answer": 0, "explanation": "die Schwester dişildir; meine kullanılır."},
+        {"question": "___ Buch ist interessant. (das Buch nötrdür)", "options": ["Mein", "Meine", "Meinem"], "answer": 0, "explanation": "Nötr isimde mein kullanılır."},
+        {"question": "___ Eltern (senin anne-baban)", "options": ["Deine", "Dein", "Dich"], "answer": 0, "explanation": "Çoğul isimde deine kullanılır."}
+      ]
+    },
+    {
+      "order_number": 8,
+      "title": "Akkusativ: einen ve keinen (eril isimler)",
+      "explanation": "Cümlede nesne olan eril isimler (der) akkusatifte den olur. Belirsiz artikel ein, einen olur; kein, keinen olur. Dişil ve nötr isimler akkusatifte değişmez: eine Katze, ein Auto.",
+      "examples": [
+        {"de": "Ich habe einen Bruder.", "tr": "Bir erkek kardeşim var."},
+        {"de": "Sie kauft den Mantel.", "tr": "Paltoyu satın alıyor."},
+        {"de": "Er braucht einen Stift.", "tr": "Bir kaleme ihtiyacı var."}
+      ],
+      "common_mistakes": [
+        "Eril nesnede der değil den, ein değil einen kullanılır.",
+        "Dişil ve nötr isimler akkusatifte değişmez: Ich habe eine Katze. / Ich habe ein Auto."
+      ],
+      "exercises": [
+        {"question": "Ich habe ___ Hund. (der Hund eril)", "options": ["einen", "ein", "eine"], "answer": 0, "explanation": "Eril nesnede ein, einen olur."},
+        {"question": "Er liest ___ Zeitung. (die Zeitung dişil)", "options": ["eine", "einen", "ein"], "answer": 0, "explanation": "Dişil isimde akkusatif değişmez: eine."},
+        {"question": "Wir kaufen ___ Tisch. (der Tisch eril)", "options": ["einen", "ein", "eine"], "answer": 0, "explanation": "Eril nesnede einen kullanılır."}
+      ]
+    }
+  ]
+}

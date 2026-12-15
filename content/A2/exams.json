@@ -1,0 +1,23 @@
+{
+  "level": "A2",
+  "package_version": 1,
+  "exams": [
+    {
+      "title": "A2 Seviye Sınavı",
+      "description": "Perfekt, Modalverben, Komparativ, Hotel ve sağlık konuları. Geçme puanı 60.",
+      "passing_score": 60,
+      "questions": [
+        {"question": "Gestern ___ ich Pizza gegessen.", "options": ["habe", "bin", "war"], "answer": 0, "explanation": "'essen' fiili Perfekt'te 'haben' ile kurulur: habe gegessen."},
+        {"question": "Ich bin nach Hamburg ___.", "options": ["gefahren", "gefährt", "gefahr"], "answer": 0, "explanation": "'fahren' fiilinin 2. ortacı 'gefahren' dir."},
+        {"question": "Ich ___ heute nicht arbeiten.", "options": ["muss", "müssen", "musst"], "answer": 0, "explanation": "'müssen' fiilinin 'ich' çekimi 'muss' olur."},
+        {"question": "Kannst du mir ___?", "options": ["helfen", "hilft", "geholfen"], "answer": 0, "explanation": "Kip fiilleri (Modalverben) kullanıldığında asıl fiil mastar halinde cümlenin sonuna gelir."},
+        {"question": "Mein Bruder ist ___ als ich.", "options": ["größer", "größter", "am größten"], "answer": 0, "explanation": "'als' ile karşılaştırmada üstünlük derecesi (Komparativ) kullanılır: größer."},
+        {"question": "Der Zug hatte zwei Stunden ___.", "options": ["Verspätung", "verspätet", "verspäten"], "answer": 0, "explanation": "'Verspätung' isim olarak 'gecikme' anlamına gelir."},
+        {"question": "Wir ___ am Samstag wandern.", "options": ["wollen", "will", "wollt"], "answer": 0, "explanation": "'wir' ile 'wollen' çekimi değişmez: wollen."},
+        {"question": "Wir haben ein Zimmer für zwei ___ reserviert.", "options": ["Personen", "Person", "Persone"], "answer": 0, "explanation": "'Person' sözcüğünün çoğulu 'Personen' dir."},
+        {"question": "Ich bin krank, ___ bleibe ich zu Hause.", "options": ["deshalb", "obwohl", "wenn"], "answer": 0, "explanation": "'deshalb' bir sonucu bildirir: hasta olduğum için evde kalıyorum."},
+        {"question": "Ich habe ___.", "options": ["Kopfschmerzen", "Geburtstag", "Urlaub gemacht"], "answer": 0, "explanation": "'Kopfschmerzen haben' baş ağrısı olmak anlamında sabit bir kalıptır."}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "level": "A1",
+  "package_version": 1,
+  "reading": [
+    {
+      "id": "a1-r1",
+      "title": "Annas Tag",
+      "text": "Anna wohnt in Berlin. Jeden Morgen steht sie um sieben Uhr auf. Sie trinkt Kaffee und isst ein Brot. Um acht Uhr fährt sie mit dem Bus zur Arbeit. Am Abend kocht sie gern und liest ein Buch.",
+      "questions": [
+        {"question": "Wo wohnt Anna?", "options": ["In Berlin", "In München", "In Wien"], "answer": 0, "explanation": "Der Text sagt: Anna wohnt in Berlin."},
+        {"question": "Wann steht Anna auf?", "options": ["Um sechs Uhr", "Um sieben Uhr", "Um acht Uhr"], "answer": 1, "explanation": "Sie steht jeden Morgen um sieben Uhr auf."},
+        {"question": "Wie fährt Anna zur Arbeit?", "options": ["Mit dem Bus", "Mit dem Auto", "Zu Fuß"], "answer": 0, "explanation": "Um acht Uhr fährt sie mit dem Bus."}
+      ]
+    },
+    {
+      "id": "a1-r2",
+      "title": "Mein Zimmer",
+      "text": "Mein Zimmer ist klein, aber sehr hell. Links steht ein Bett, rechts ein Schreibtisch. Auf dem Schreibtisch liegen meine Bücher. Die Wand ist blau. Ich finde mein Zimmer schön.",
+      "questions": [
+        {"question": "Wie ist das Zimmer?", "options": ["Groß und dunkel", "Klein und hell", "Klein und dunkel"], "answer": 1, "explanation": "Das Zimmer ist klein, aber sehr hell."},
+        {"question": "Was steht rechts?", "options": ["Ein Bett", "Ein Schreibtisch", "Ein Schrank"], "answer": 1, "explanation": "Rechts steht ein Schreibtisch."},
+        {"question": "Welche Farbe hat die Wand?", "options": ["Weiß", "Grün", "Blau"], "answer": 2, "explanation": "Die Wand ist blau."}
+      ]
+    }
+  ],
+  "writing": [
+    {
+      "id": "a1-w1",
+      "prompt": "Kendini tanıtan kısa bir mesaj yaz: adın ve nereli olduğun. (Ich heiße ..., Ich komme aus ...)",
+      "min_words": 8,
+      "max_words": 40,
+      "required": ["Ich heiße", "Ich komme aus"],
+      "sample": "Hallo! Ich heiße Mehmet. Ich komme aus Istanbul. Ich bin Student."
+    },
+    {
+      "id": "a1-w2",
+      "prompt": "Bugün ne yaptığını kısa olarak anlat. 'heute' kelimesini kullan.",
+      "min_words": 8,
+      "max_words": 40,
+      "required": ["heute"],
+      "sample": "Heute stehe ich um sieben Uhr auf. Ich trinke Kaffee und fahre mit dem Bus zur Arbeit."
+    },
+    {
+      "id": "a1-w3",
+      "prompt": "Bir restoranda masa ayırtmak için kısa bir not yaz. 'Ich möchte' ve 'Tisch' kelimelerini kullan.",
+      "min_words": 10,
+      "max_words": 50,
+      "required": ["Ich möchte", "Tisch"],
+      "sample": "Guten Tag, ich möchte einen Tisch für zwei Personen reservieren. Vielen Dank!"
+    }
+  ],
+  "translation": [
+    {"id": "a1-t1", "turkish": "Ben Almanya'da yaşıyorum.", "accepted": ["Ich wohne in Deutschland.", "Ich lebe in Deutschland."]},
+    {"id": "a1-t2", "turkish": "Bu çok güzel bir kitap.", "accepted": ["Das ist ein sehr schönes Buch.", "Das ist ein schönes Buch."]},
+    {"id": "a1-t3", "turkish": "Bugün hava çok soğuk.", "accepted": ["Heute ist das Wetter sehr kalt.", "Das Wetter ist heute sehr kalt."]},
+    {"id": "a1-t4", "turkish": "Lütfen bana bir kahve getirin.", "accepted": ["Bringen Sie mir bitte einen Kaffee.", "Bitte bringen Sie mir einen Kaffee."]},
+    {"id": "a1-t5", "turkish": "Ben öğrenciyim.", "accepted": ["Ich bin Student.", "Ich bin Studentin."]},
+    {"id": "a1-t6", "turkish": "Yarın saat sekizde buluşalım.", "accepted": ["Treffen wir uns morgen um acht Uhr.", "Wir treffen uns morgen um acht Uhr."]}
+  ]
+}

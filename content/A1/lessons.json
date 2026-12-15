@@ -1,0 +1,274 @@
+{
+  "level": "A1",
+  "package_version": 1,
+  "lessons": [
+    {
+      "unit_id": "a1-u1",
+      "unit_order": 1,
+      "unit_title": "Selamlaşma ve tanışma",
+      "order_number": 1,
+      "title": "Merhaba ve hoş geldiniz",
+      "description": "Günün farklı saatlerinde selamlaşma ve veda.",
+      "sections": [
+        {"type": "text", "heading": "Selamlaşma", "body": "Almancada selamlaşma günün saatine göre değişir. Samimi ortamda Hallo ve Tschüß yaygındır; resmi ortamda Guten Tag ve Auf Wiedersehen tercih edilir."},
+        {"type": "table", "heading": "Günün saatine göre selam", "headers": ["Almanca", "Türkçe"], "rows": [["Guten Morgen", "Günaydın (sabah)"], ["Guten Tag", "İyi günler (öğlen ve öğleden sonra)"], ["Guten Abend", "İyi akşamlar"], ["Gute Nacht", "İyi geceler (ayrılırken veya yatarken)"]]},
+        {"type": "dialogue", "heading": "Diyalog", "lines": [
+          {"speaker": "Anna", "de": "Guten Morgen, Herr Müller!", "tr": "Günaydın, Bay Müller!"},
+          {"speaker": "Herr Müller", "de": "Guten Morgen, Anna. Wie geht es Ihnen?", "tr": "Günaydın, Anna. Nasılsınız?"},
+          {"speaker": "Anna", "de": "Danke, gut. Und Ihnen?", "tr": "Teşekkürler, iyiyim. Siz nasılsınız?"},
+          {"speaker": "Herr Müller", "de": "Auch gut. Auf Wiedersehen!", "tr": "Ben de iyiyim. Görüşmek üzere!"}
+        ]},
+        {"type": "tip", "body": "Wie geht's? samimi bir sorudur; Wie geht es Ihnen? resmi kullanımdır. Yanıt olarak Danke, gut yeterlidir."}
+      ],
+      "exercises": [
+        {"question": "Sabah saat 8'de bir meslektaşınıza ne dersiniz?", "options": ["Gute Nacht", "Guten Morgen", "Guten Abend"], "answer": 1, "explanation": "Sabah selamı Guten Morgen'dir."},
+        {"question": "Gece yatarken ne dersiniz?", "options": ["Guten Tag", "Gute Nacht", "Guten Morgen"], "answer": 1, "explanation": "Gute Nacht, iyi geceler anlamına gelir."},
+        {"question": "Wie geht es Ihnen? sorusunun anlamı nedir?", "options": ["Adınız ne?", "Nasılsınız?", "Nerelisiniz?"], "answer": 1, "explanation": "Wie geht es Ihnen? resmi olarak Nasılsınız? demektir."}
+      ]
+    },
+    {
+      "unit_id": "a1-u1",
+      "unit_order": 1,
+      "unit_title": "Selamlaşma ve tanışma",
+      "order_number": 2,
+      "title": "Ich heiße ... – kendini tanıtma",
+      "description": "Adını, yerini ve nereli olduğunu söylemek.",
+      "sections": [
+        {"type": "text", "heading": "Kendini tanıtma", "body": "Kendinizi tanıtmak için Ich heiße ... kalıbını kullanırsınız. Birine adını sorarken resmi olarak Wie heißen Sie?, samimi olarak Wie heißt du? dersiniz."},
+        {"type": "table", "heading": "Örnek cümleler", "headers": ["Almanca", "Türkçe"], "rows": [["Ich heiße Lena.", "Benim adım Lena."], ["Ich komme aus der Türkei.", "Türkiye'denim."], ["Ich wohne in Berlin.", "Berlin'de yaşıyorum."], ["Ich bin Student.", "Öğrenciyim."]]},
+        {"type": "text", "heading": "Sie mi, du mu?", "body": "Sie resmi hitaptır ve her zaman büyük harfle yazılır. du aile, arkadaş ve yakın çevre içindir. Emin değilseniz Sie kullanın."},
+        {"type": "dialogue", "heading": "Diyalog", "lines": [
+          {"speaker": "Max", "de": "Hallo, ich heiße Max. Wie heißt du?", "tr": "Merhaba, benim adım Max. Senin adın ne?"},
+          {"speaker": "Lena", "de": "Ich heiße Lena. Woher kommst du?", "tr": "Benim adım Lena. Nerelisin?"},
+          {"speaker": "Max", "de": "Ich komme aus Österreich.", "tr": "Avusturyalıyım."}
+        ]}
+      ],
+      "exercises": [
+        {"question": "Kendinizi tanıtırken hangi kalıp doğrudur?", "options": ["Ich heiße Anna.", "Ich heiße bin Anna.", "Mein heiße Anna."], "answer": 0, "explanation": "Doğru kalıp Ich heiße ... şeklindedir."},
+        {"question": "Resmi bir ortamda adınızı nasıl sorarsınız?", "options": ["Wie heißt du?", "Wie heißen Sie?", "Wie bist du?"], "answer": 1, "explanation": "Resmi hitapta Wie heißen Sie? kullanılır."},
+        {"question": "Ich komme aus der Türkei. cümlesinin anlamı nedir?", "options": ["Türkiye'de yaşıyorum.", "Türkiye'denim.", "Türkiye'ye gidiyorum."], "answer": 1, "explanation": "Ich komme aus ..., nereli olduğunuzu söyler."}
+      ]
+    },
+    {
+      "unit_id": "a1-u1",
+      "unit_order": 1,
+      "unit_title": "Selamlaşma ve tanışma",
+      "order_number": 3,
+      "title": "Sayılar ve yaş",
+      "description": "0'dan 20'ye sayılar ve yaş bilgisi.",
+      "sections": [
+        {"type": "text", "heading": "0'dan 20'ye sayılar", "body": "13 ile 19 arasındaki sayılar -zehn ekiyle biter. 20 ve sonrası -zig ile biter."},
+        {"type": "table", "heading": "Sayılar", "headers": ["Sayı", "Almanca", "Sayı", "Almanca"], "rows": [["0", "null", "11", "elf"], ["1", "eins", "12", "zwölf"], ["2", "zwei", "13", "dreizehn"], ["3", "drei", "14", "vierzehn"], ["4", "vier", "15", "fünfzehn"], ["5", "fünf", "16", "sechzehn"], ["6", "sechs", "17", "siebzehn"], ["7", "sieben", "18", "achtzehn"], ["8", "acht", "19", "neunzehn"], ["9", "neun", "20", "zwanzig"], ["10", "zehn", "", ""]]},
+        {"type": "text", "heading": "Yaşını söylemek", "body": "Yaşınızı Ich bin ... Jahre alt. diyerek söylersiniz. Telefon numaraları genellikle rakam rakam okunur."},
+        {"type": "dialogue", "heading": "Diyalog", "lines": [
+          {"speaker": "Anna", "de": "Wie alt bist du?", "tr": "Kaç yaşındasın?"},
+          {"speaker": "Ali", "de": "Ich bin achtzehn Jahre alt.", "tr": "On sekiz yaşındayım."}
+        ]}
+      ],
+      "exercises": [
+        {"question": "dreizehn hangi sayıdır?", "options": ["3", "13", "30"], "answer": 1, "explanation": "dreizehn, on üç demektir."},
+        {"question": "Ich bin zwanzig Jahre alt. cümlesinde kişi kaç yaşındadır?", "options": ["12", "20", "22"], "answer": 1, "explanation": "zwanzig, yirmi demektir."},
+        {"question": "fünfzehn hangi sayıdır?", "options": ["5", "15", "50"], "answer": 1, "explanation": "fünfzehn, on beş demektir."}
+      ]
+    },
+    {
+      "unit_id": "a1-u2",
+      "unit_order": 2,
+      "unit_title": "Aile ve günlük yaşam",
+      "order_number": 1,
+      "title": "Familie – aile",
+      "description": "Aile üyeleri ve mein / dein kullanımı.",
+      "sections": [
+        {"type": "text", "heading": "Aile üyeleri", "body": "Almancada her isim bir artikelle gelir: der (eril), die (dişil), das (nötr). Aile sözcüklerinin çoğu bu kuralı izler."},
+        {"type": "table", "heading": "Aile sözcükleri", "headers": ["Almanca", "Türkçe"], "rows": [["der Vater", "baba"], ["die Mutter", "anne"], ["der Bruder", "erkek kardeş"], ["die Schwester", "kız kardeş"], ["das Kind", "çocuk"], ["die Eltern", "anne-baba"]]},
+        {"type": "text", "heading": "mein ve dein", "body": "mein (benim) ve dein (senin) isimden önce gelir. Eril ve nötr isimlerle mein / dein, dişil isimlerle meine / deine kullanılır."},
+        {"type": "dialogue", "heading": "Diyalog", "lines": [
+          {"speaker": "Lena", "de": "Das ist meine Mutter.", "tr": "Bu benim annem."},
+          {"speaker": "Max", "de": "Und das ist dein Bruder?", "tr": "Ve bu senin erkek kardeşin mi?"},
+          {"speaker": "Lena", "de": "Ja, das ist mein Bruder.", "tr": "Evet, bu benim erkek kardeşim."}
+        ]}
+      ],
+      "exercises": [
+        {"question": "___ Mutter (benim annem) için doğru biçim hangisidir?", "options": ["mein", "meine", "meinen"], "answer": 1, "explanation": "Dişil isimlerle meine kullanılır."},
+        {"question": "___ Kind (benim çocuğum) için doğru biçim hangisidir?", "options": ["mein", "meine", "meinem"], "answer": 0, "explanation": "das Kind nötrdür; mein kullanılır."},
+        {"question": "die Eltern ne anlama gelir?", "options": ["kardeşler", "anne-baba", "çocuklar"], "answer": 1, "explanation": "die Eltern, anne-baba demektir."}
+      ]
+    },
+    {
+      "unit_id": "a1-u2",
+      "unit_order": 2,
+      "unit_title": "Aile ve günlük yaşam",
+      "order_number": 2,
+      "title": "Wochentage und Uhrzeit – günler ve saat",
+      "description": "Haftanın günleri ve saati sormak.",
+      "sections": [
+        {"type": "text", "heading": "Günler", "body": "Haftanın günleri eril isimlerdir ve der ile başlar. Belirli bir gün için am kullanılır: am Montag (pazartesi günü)."},
+        {"type": "table", "heading": "Haftanın günleri", "headers": ["Almanca", "Türkçe"], "rows": [["Montag", "Pazartesi"], ["Dienstag", "Salı"], ["Mittwoch", "Çarşamba"], ["Donnerstag", "Perşembe"], ["Freitag", "Cuma"], ["Samstag", "Cumartesi"], ["Sonntag", "Pazar"]]},
+        {"type": "text", "heading": "Saat", "body": "Saati sormak için Wie spät ist es? ya da Wie viel Uhr ist es? diye sorarsınız. halb drei, saat 2:30 demektir: halb bir sonraki saate doğru yarımı anlatır."},
+        {"type": "dialogue", "heading": "Diyalog", "lines": [
+          {"speaker": "Anna", "de": "Entschuldigung, wie spät ist es?", "tr": "Affedersiniz, saat kaç?"},
+          {"speaker": "Tom", "de": "Es ist halb drei.", "tr": "Saat 2:30."}
+        ]}
+      ],
+      "exercises": [
+        {"question": "Donnerstag hangi gündür?", "options": ["Pazartesi", "Perşembe", "Pazar"], "answer": 1, "explanation": "Donnerstag, perşembe gününe karşılık gelir."},
+        {"question": "Saat 14:30 Almancada nasıl söylenir?", "options": ["halb drei", "halb vier", "zwei halb"], "answer": 0, "explanation": "14:30, halb drei olarak söylenir."},
+        {"question": "Am Freitag ifadesi ne anlama gelir?", "options": ["Cuma günü", "Cuma gibi", "Cumadan önce"], "answer": 0, "explanation": "am Freitag, cuma günü demektir."}
+      ]
+    },
+    {
+      "unit_id": "a1-u2",
+      "unit_order": 2,
+      "unit_title": "Aile ve günlük yaşam",
+      "order_number": 3,
+      "title": "Im Café – kafede",
+      "description": "Kafede sipariş vermek ve hesap istemek.",
+      "sections": [
+        {"type": "text", "heading": "Sipariş verme", "body": "Kafede veya restoranda Ich möchte ... (... istiyorum) kalıbını kullanın. Ich hätte gern ... daha nazik bir alternatiftir."},
+        {"type": "table", "heading": "Kafede kullanılan ifadeler", "headers": ["Almanca", "Türkçe"], "rows": [["Ich möchte einen Kaffee, bitte.", "Lütfen bir kahve istiyorum."], ["Ein Tee, bitte.", "Bir çay, lütfen."], ["Die Rechnung, bitte.", "Hesap, lütfen."], ["Wie viel kostet das?", "Bu ne kadar?"]]},
+        {"type": "tip", "body": "Bitte hem lütfen hem de buyurun anlamına gelir. Teşekkür etmek için Danke yeterlidir."},
+        {"type": "dialogue", "heading": "Diyalog", "lines": [
+          {"speaker": "Kellner", "de": "Guten Tag! Was möchten Sie?", "tr": "İyi günler! Ne istersiniz?"},
+          {"speaker": "Anna", "de": "Ich möchte einen Kaffee, bitte.", "tr": "Lütfen bir kahve istiyorum."},
+          {"speaker": "Kellner", "de": "Gern. Möchten Sie noch etwas?", "tr": "Tabii. Başka bir şey ister misiniz?"},
+          {"speaker": "Anna", "de": "Nein, danke. Die Rechnung, bitte.", "tr": "Hayır, teşekkürler. Hesap, lütfen."}
+        ]}
+      ],
+      "exercises": [
+        {"question": "Kafede bir çay istemek için hangisini söylersiniz?", "options": ["Ich möchte einen Tee, bitte.", "Ich heiße Tee.", "Ich bin Tee."], "answer": 0, "explanation": "Ich möchte einen Tee, bitte. doğru kalıptır."},
+        {"question": "Hesabı istemek için hangisi kullanılır?", "options": ["Die Rechnung, bitte.", "Die Familie, bitte.", "Die Zeit, bitte."], "answer": 0, "explanation": "Die Rechnung, bitte. hesap istemek demektir."},
+        {"question": "Wie viel kostet das? ne demektir?", "options": ["Bu ne kadar?", "Bu ne zaman?", "Bu nerede?"], "answer": 0, "explanation": "Wie viel kostet das?, bu ne kadar? demektir."}
+      ]
+    },
+    {
+      "unit_id": "a1-u3",
+      "unit_order": 3,
+      "unit_title": "Şehir ve ulaşım",
+      "order_number": 1,
+      "title": "Wo ist der Bahnhof? – yön sorma",
+      "description": "Bir yerin nerede olduğunu sormak ve yön tarif etmek.",
+      "sections": [
+        {"type": "text", "heading": "Yer sormak", "body": "Bir yerin nerede olduğunu Wo ist ...? diye sorarsınız. Cevapta links (sol), rechts (sağ) ve geradeaus (düz) kullanılır."},
+        {"type": "table", "heading": "Şehirde yerler", "headers": ["Almanca", "Türkçe"], "rows": [["der Bahnhof", "tren istasyonu"], ["die Apotheke", "eczane"], ["die Bank", "banka"], ["der Supermarkt", "süpermarket"], ["das Krankenhaus", "hastane"]]},
+        {"type": "dialogue", "heading": "Diyalog", "lines": [
+          {"speaker": "Anna", "de": "Entschuldigung, wo ist der Bahnhof?", "tr": "Affedersiniz, tren istasyonu nerede?"},
+          {"speaker": "Passant", "de": "Gehen Sie geradeaus und dann links.", "tr": "Düz gidin, sonra sola dönün."}
+        ]},
+        {"type": "tip", "body": "Nazik bir soru için Entschuldigung, ... diye başlayabilirsiniz."}
+      ],
+      "exercises": [
+        {"question": "Wo ist die Apotheke? ne demektir?", "options": ["Eczane nerede?", "Banka nerede?", "Hastane ne zaman?"], "answer": 0, "explanation": "die Apotheke, eczanedir."},
+        {"question": "Düz gidin anlamına gelen cümle hangisidir?", "options": ["Gehen Sie geradeaus.", "Gehen Sie links.", "Gehen Sie rechts."], "answer": 0, "explanation": "geradeaus, düz demektir."},
+        {"question": "der Bahnhof hangi anlama gelir?", "options": ["tren istasyonu", "havaalanı", "otobüs durağı"], "answer": 0, "explanation": "der Bahnhof, tren istasyonudur."}
+      ]
+    },
+    {
+      "unit_id": "a1-u3",
+      "unit_order": 3,
+      "unit_title": "Şehir ve ulaşım",
+      "order_number": 2,
+      "title": "Einkaufen – alışveriş",
+      "description": "Markette ürün istemek ve miktar belirtmek.",
+      "sections": [
+        {"type": "text", "heading": "İhtiyaç bildirme", "body": "Marketteyken Ich brauche ... (... lazım / ... ihtiyacım var) kalıbını kullanırsınız."},
+        {"type": "table", "heading": "Market ürünleri", "headers": ["Almanca", "Türkçe"], "rows": [["das Brot", "ekmek"], ["die Milch", "süt"], ["das Wasser", "su"], ["der Käse", "peynir"], ["das Obst", "meyve"], ["das Gemüse", "sebze"]]},
+        {"type": "text", "heading": "Miktar", "body": "Miktar için ein Kilo (bir kilo), zwei Liter (iki litre), ein Stück (bir parça) gibi ifadeler kullanılır. Kalıp: Ich brauche + sayı + birim + ürün."},
+        {"type": "dialogue", "heading": "Diyalog", "lines": [
+          {"speaker": "Verkäuferin", "de": "Was darf es sein?", "tr": "Buyurun, ne alabilirim?"},
+          {"speaker": "Tom", "de": "Ich brauche ein Kilo Äpfel und zwei Liter Milch, bitte.", "tr": "Bir kilo elma ve iki litre süt istiyorum, lütfen."}
+        ]}
+      ],
+      "exercises": [
+        {"question": "Süt kelimesinin Almancası hangisidir?", "options": ["die Milch", "das Brot", "der Käse"], "answer": 0, "explanation": "Süt, die Milch'tir."},
+        {"question": "zwei Liter Wasser ne demektir?", "options": ["iki litre su", "iki kilo su", "iki parça su"], "answer": 0, "explanation": "Liter litre, Wasser su demektir."},
+        {"question": "Ich brauche ... kalıbı ne anlama gelir?", "options": ["... istiyorum (nazik bir istek)", "... lazım / ihtiyacım var", "... bilirim"], "answer": 1, "explanation": "brauchen, ihtiyaç duymak demektir."}
+      ]
+    },
+    {
+      "unit_id": "a1-u3",
+      "unit_order": 3,
+      "unit_title": "Şehir ve ulaşım",
+      "order_number": 3,
+      "title": "Mit dem Bus oder mit dem Zug? – ulaşım araçları",
+      "description": "Ulaşım araçlarını adlandırmak ve nasıl gittiğini anlatmak.",
+      "sections": [
+        {"type": "text", "heading": "Ulaşım araçları", "body": "Ulaşım araçları eril, dişil veya nötr olabilir. Araçla gitmek için mit kullanılır: mit dem Bus (eril/nötr, datif), mit der Bahn (dişil, datif)."},
+        {"type": "table", "heading": "Ulaşım araçları", "headers": ["Almanca", "Türkçe"], "rows": [["der Bus", "otobüs"], ["der Zug", "tren"], ["die U-Bahn", "metro"], ["das Auto", "araba"], ["das Fahrrad", "bisiklet"], ["das Flugzeug", "uçak"]]},
+        {"type": "text", "heading": "Nasıl gidiyorsun?", "body": "Ich fahre mit dem Bus. cümlesi otobüsle gittiğinizi söyler. Fahren burada araçla gitmek anlamındadır."},
+        {"type": "dialogue", "heading": "Diyalog", "lines": [
+          {"speaker": "Anna", "de": "Wie kommst du zur Arbeit?", "tr": "İşe nasıl gidiyorsun?"},
+          {"speaker": "Max", "de": "Ich fahre mit dem Fahrrad.", "tr": "Bisikletle gidiyorum."}
+        ]}
+      ],
+      "exercises": [
+        {"question": "Mit dem Zug ne anlama gelir?", "options": ["trenle", "otobüsle", "arabayla"], "answer": 0, "explanation": "der Zug, tren demektir."},
+        {"question": "das Flugzeug hangi araçtır?", "options": ["uçak", "metro", "bisiklet"], "answer": 0, "explanation": "das Flugzeug, uçaktır."},
+        {"question": "Ich fahre mit dem Bus. cümlesinde hangi edat kullanılmıştır?", "options": ["mit", "für", "bei"], "answer": 0, "explanation": "mit, ile/-le anlamındadır."}
+      ]
+    },
+    {
+      "unit_id": "a1-u4",
+      "unit_order": 4,
+      "unit_title": "Hobiler ve günlük rutin",
+      "order_number": 1,
+      "title": "Hobbys – hobiler",
+      "description": "Neyi sevdiğini ve sevmediğini söylemek.",
+      "sections": [
+        {"type": "text", "heading": "Sevmek ve sevmemek", "body": "Bir şeyi sevdiğinizi söylemek için gern kelimesini fiilin yanına koyarsınız: Ich lese gern. (Okumayı severim.) Sevmediğinizi söylemek için nicht gern kullanılır."},
+        {"type": "table", "heading": "Hobiler", "headers": ["Almanca", "Türkçe"], "rows": [["lesen", "okumak"], ["schwimmen", "yüzmek"], ["Fußball spielen", "futbol oynamak"], ["Musik hören", "müzik dinlemek"], ["kochen", "yemek pişirmek"], ["reisen", "seyahat etmek"]]},
+        {"type": "dialogue", "heading": "Diyalog", "lines": [
+          {"speaker": "Lena", "de": "Was machst du gern?", "tr": "Boş zamanlarında ne yapmayı seversin?"},
+          {"speaker": "Max", "de": "Ich spiele gern Fußball. Ich koche nicht gern.", "tr": "Futbol oynamayı severim. Yemek pişirmeyi sevmem."}
+        ]}
+      ],
+      "exercises": [
+        {"question": "Ich lese gern. cümlesi ne anlama gelir?", "options": ["Okumayı severim.", "Okumam lazım.", "Okumak istemiyorum."], "answer": 0, "explanation": "gern, severek anlamındadır."},
+        {"question": "Musik hören ne demektir?", "options": ["müzik dinlemek", "müzik yapmak", "müzik öğretmek"], "answer": 0, "explanation": "hören, dinlemek demektir."},
+        {"question": "Bir şeyi sevmediğinizi söylemek için hangi ifade kullanılır?", "options": ["nicht gern", "gern nicht", "kein gern"], "answer": 0, "explanation": "nicht gern, sevmemek anlamındadır."}
+      ]
+    },
+    {
+      "unit_id": "a1-u4",
+      "unit_order": 4,
+      "unit_title": "Hobiler ve günlük rutin",
+      "order_number": 2,
+      "title": "Mein Tag – günüm",
+      "description": "Ayrılabilen fiillerle günlük rutini anlatmak.",
+      "sections": [
+        {"type": "text", "heading": "Ayrılabilen fiiller", "body": "Bazı fiiller cümlede ikiye ayrılır. aufstehen (kalkmak) fiilinde auf kısmı cümlenin sonuna gider: Ich stehe um sieben Uhr auf. (Saat yedide kalkarım.)"},
+        {"type": "table", "heading": "Sık kullanılan ayrılabilen fiiller", "headers": ["Almanca", "Türkçe"], "rows": [["aufstehen", "kalkmak"], ["anfangen", "başlamak"], ["fernsehen", "televizyon izlemek"], ["einkaufen", "alışveriş yapmak"]]},
+        {"type": "tip", "body": "Cümlede ikinci sıradaki fiil çekimlenir; ayrılan kısım cümlenin sonuna gider."},
+        {"type": "dialogue", "heading": "Diyalog", "lines": [
+          {"speaker": "Anna", "de": "Wann stehst du auf?", "tr": "Ne zaman kalkıyorsun?"},
+          {"speaker": "Ali", "de": "Um sieben Uhr. Dann fange ich um acht an zu arbeiten.", "tr": "Saat yedide. Sonra saat sekizde çalışmaya başlıyorum."}
+        ]}
+      ],
+      "exercises": [
+        {"question": "Hangi cümle doğrudur?", "options": ["Ich stehe um sieben auf.", "Ich aufstehe um sieben.", "Ich stehe auf um sieben."], "answer": 0, "explanation": "Ayrılan kısım auf, cümlenin sonuna gider."},
+        {"question": "Ich sehe abends fern. cümlesinde ayrılan kısım hangisidir?", "options": ["fern", "sehe", "abends"], "answer": 0, "explanation": "fernsehen fiilinde ayrılan kısım fern'dir."},
+        {"question": "anfangen fiilinin anlamı nedir?", "options": ["başlamak", "bitirmek", "beklemek"], "answer": 0, "explanation": "anfangen, başlamak demektir."}
+      ]
+    },
+    {
+      "unit_id": "a1-u4",
+      "unit_order": 4,
+      "unit_title": "Hobiler ve günlük rutin",
+      "order_number": 3,
+      "title": "Das Wetter – hava durumu",
+      "description": "Hava durumunu sormak ve anlatmak.",
+      "sections": [
+        {"type": "text", "heading": "Hava durumu", "body": "Hava durumunu Wie ist das Wetter? diye sorarsınız. Cevapta Es regnet. (yağmur yağıyor), Die Sonne scheint. (güneş parlıyor) veya Es ist kalt / warm. (soğuk / sıcak) kullanılır."},
+        {"type": "table", "heading": "Hava ifadeleri", "headers": ["Almanca", "Türkçe"], "rows": [["Es schneit.", "kar yağıyor."], ["Es ist windig.", "rüzgârlı."], ["Es ist bewölkt.", "bulutlu."], ["Es ist heiß.", "çok sıcak."]]},
+        {"type": "dialogue", "heading": "Diyalog", "lines": [
+          {"speaker": "Lena", "de": "Wie ist das Wetter heute?", "tr": "Bugün hava nasıl?"},
+          {"speaker": "Max", "de": "Es regnet, aber morgen scheint die Sonne.", "tr": "Yağmur yağıyor ama yarın güneş açacak."}
+        ]}
+      ],
+      "exercises": [
+        {"question": "Es regnet. ne anlama gelir?", "options": ["Yağmur yağıyor.", "Kar yağıyor.", "Güneş açıyor."], "answer": 0, "explanation": "regnen, yağmur yağmak demektir."},
+        {"question": "Wie ist das Wetter? sorusunun cevabı hangisi olabilir?", "options": ["Es ist kalt.", "Ich bin zwanzig.", "Das ist mein Bruder."], "answer": 0, "explanation": "Hava durumu sorusuna Es ist ... ile cevap verilir."},
+        {"question": "Die Sonne scheint. cümlesi ne demektir?", "options": ["Güneş parlıyor.", "Rüzgâr esiyor.", "Kar yağıyor."], "answer": 0, "explanation": "scheinen, parlamak demektir."}
+      ]
+    }
+  ]
+}

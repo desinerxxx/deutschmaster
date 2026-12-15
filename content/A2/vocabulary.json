@@ -1,0 +1,30 @@
+{
+  "level": "A2",
+  "package_version": 1,
+  "words": [
+    {"german_word": "Arzt", "article": "der", "plural": "Ärzte", "word_type": "Nomen", "turkish_meaning": "doktor", "example_sentence": "Der Arzt hat Zeit für mich.", "example_translation": "Doktorun benim için vakti var.", "category": "Sağlık"},
+    {"german_word": "Arbeit", "article": "die", "plural": "Arbeiten", "word_type": "Nomen", "turkish_meaning": "iş, çalışma", "example_sentence": "Die Arbeit beginnt um neun.", "example_translation": "İş dokuzda başlıyor.", "category": "İş"},
+    {"german_word": "Termin", "article": "der", "plural": "Termine", "word_type": "Nomen", "turkish_meaning": "randevu", "example_sentence": "Ich habe morgen einen Termin.", "example_translation": "Yarın bir randevum var.", "category": "Sağlık"},
+    {"german_word": "Rezept", "article": "das", "plural": "Rezepte", "word_type": "Nomen", "turkish_meaning": "reçete", "example_sentence": "Der Arzt schreibt ein Rezept.", "example_translation": "Doktor bir reçete yazıyor.", "category": "Sağlık"},
+    {"german_word": "Hotel", "article": "das", "plural": "Hotels", "word_type": "Nomen", "turkish_meaning": "otel", "example_sentence": "Das Hotel liegt im Zentrum.", "example_translation": "Otel şehir merkezinde.", "category": "Seyahat"},
+    {"german_word": "Reise", "article": "die", "plural": "Reisen", "word_type": "Nomen", "turkish_meaning": "yolculuk, seyahat", "example_sentence": "Die Reise nach Wien war schön.", "example_translation": "Viyana yolculuğu güzeldi.", "category": "Seyahat"},
+    {"german_word": "Urlaub", "article": "der", "plural": "Urlaube", "word_type": "Nomen", "turkish_meaning": "tatil", "example_sentence": "Im Sommer mache ich Urlaub.", "example_translation": "Yazın tatile çıkıyorum.", "category": "Seyahat"},
+    {"german_word": "Miete", "article": "die", "plural": null, "word_type": "Nomen", "turkish_meaning": "kira", "example_sentence": "Die Miete ist hoch.", "example_translation": "Kira yüksek.", "category": "Günlük yaşam"},
+    {"german_word": "Fieber", "article": "das", "plural": null, "word_type": "Nomen", "turkish_meaning": "ateş", "example_sentence": "Ich habe Fieber.", "example_translation": "Ateşim var.", "category": "Sağlık"},
+    {"german_word": "Tablette", "article": "die", "plural": "Tabletten", "word_type": "Nomen", "turkish_meaning": "hap, tablet", "example_sentence": "Nehmen Sie eine Tablette.", "example_translation": "Bir hap alın.", "category": "Sağlık"},
+    {"german_word": "fahren", "article": null, "plural": null, "word_type": "Verb", "turkish_meaning": "gitmek (araçla), sürmek", "example_sentence": "Wir fahren mit dem Zug.", "example_translation": "Trenle gidiyoruz.", "category": "Seyahat"},
+    {"german_word": "helfen", "article": null, "plural": null, "word_type": "Verb", "turkish_meaning": "yardım etmek", "example_sentence": "Kannst du mir helfen?", "example_translation": "Bana yardım edebilir misin?", "category": "Günlük yaşam"},
+    {"german_word": "bleiben", "article": null, "plural": null, "word_type": "Verb", "turkish_meaning": "kalmak", "example_sentence": "Ich bleibe heute zu Hause.", "example_translation": "Bugün evde kalıyorum.", "category": "Günlük yaşam"},
+    {"german_word": "vergessen", "article": null, "plural": null, "word_type": "Verb", "turkish_meaning": "unutmak", "example_sentence": "Ich habe den Schlüssel vergessen.", "example_translation": "Anahtarı unuttum.", "category": "Günlük yaşam"},
+    {"german_word": "erzählen", "article": null, "plural": null, "word_type": "Verb", "turkish_meaning": "anlatmak", "example_sentence": "Er erzählt eine lustige Geschichte.", "example_translation": "Komik bir hikâye anlatıyor.", "category": "Günlük yaşam"},
+    {"german_word": "verstehen", "article": null, "plural": null, "word_type": "Verb", "turkish_meaning": "anlamak", "example_sentence": "Ich verstehe dich nicht.", "example_translation": "Seni anlamıyorum.", "category": "Eğitim"},
+    {"german_word": "krank", "article": null, "plural": null, "word_type": "Adjektiv", "turkish_meaning": "hasta", "example_sentence": "Mein Kind ist krank.", "example_translation": "Çocuğum hasta.", "category": "Sağlık"},
+    {"german_word": "teuer", "article": null, "plural": null, "word_type": "Adjektiv", "turkish_meaning": "pahalı", "example_sentence": "Das Restaurant ist sehr teuer.", "example_translation": "Restoran çok pahalı.", "category": "Yemek"},
+    {"german_word": "billig", "article": null, "plural": null, "word_type": "Adjektiv", "turkish_meaning": "ucuz", "example_sentence": "Der Bus ist billig.", "example_translation": "Otobüs ucuz.", "category": "Seyahat"},
+    {"german_word": "freundlich", "article": null, "plural": null, "word_type": "Adjektiv", "turkish_meaning": "arkadaş canlısı, nazik", "example_sentence": "Die Verkäuferin ist sehr freundlich.", "example_translation": "Satıcı çok nazik.", "category": "Günlük yaşam"},
+    {"german_word": "oft", "article": null, "plural": null, "word_type": "Adverb", "turkish_meaning": "sık sık", "example_sentence": "Wir essen oft zusammen.", "example_translation": "Sık sık birlikte yemek yiyoruz.", "category": "Günlük yaşam"},
+    {"german_word": "immer", "article": null, "plural": null, "word_type": "Adverb", "turkish_meaning": "her zaman", "example_sentence": "Er kommt immer pünktlich.", "example_translation": "Her zaman zamanında gelir.", "category": "Günlük yaşam"},
+    {"german_word": "manchmal", "article": null, "plural": null, "word_type": "Adverb", "turkish_meaning": "bazen", "example_sentence": "Manchmal gehe ich spazieren.", "example_translation": "Bazen yürüyüşe çıkarım.", "category": "Günlük yaşam"},
+    {"german_word": "schon", "article": null, "plural": null, "word_type": "Adverb", "turkish_meaning": "zaten, artık", "example_sentence": "Ich habe schon gegessen.", "example_translation": "Zaten yemek yedim.", "category": "Günlük yaşam"}
+  ]
+}

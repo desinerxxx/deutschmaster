@@ -1,0 +1,265 @@
+{
+  "level": "A2",
+  "package_version": 1,
+  "lessons": [
+    {
+      "unit_id": "a2-u1",
+      "unit_order": 1,
+      "unit_title": "Vergangenheit: Erlebnisse erzählen",
+      "order_number": 1,
+      "title": "Was hast du gestern gemacht? – Perfekt mit haben",
+      "description": "Günlük olayları geçmişte anlatmak için haben ile Perfekt.",
+      "sections": [
+        {"type": "text", "heading": "Perfekt", "body": "Konuşma dilinde geçmişi anlatmak için Perfekt kullanılır. Kalıp: haben (çekimli) + Partizip II. Partizip II cümlenin sonuna gider: Ich habe ein Buch gelesen."},
+        {"type": "table", "heading": "Partizip II örnekleri", "headers": ["Fiil", "Partizip II", "Türkçe"], "rows": [["machen", "gemacht", "yapmak"], ["kaufen", "gekauft", "satın almak"], ["lernen", "gelernt", "öğrenmek"], ["essen", "gegessen", "yemek"], ["sehen", "gesehen", "görmek"], ["lesen", "gelesen", "okumak"]]},
+        {"type": "dialogue", "heading": "Diyalog", "lines": [
+          {"speaker": "Anna", "de": "Was hast du am Wochenende gemacht?", "tr": "Hafta sonu ne yaptın?"},
+          {"speaker": "Ali", "de": "Ich habe ein Buch gelesen und einen Film gesehen.", "tr": "Bir kitap okudum ve bir film izledim."}
+        ]},
+        {"type": "tip", "body": "Düzenli fiiller ge- ... -t kalıbını alır: machen → gemacht. Düzensiz fiiller çoğunlukla -en ile biter: essen → gegessen."}
+      ],
+      "exercises": [
+        {"question": "Partizip II: kaufen → ?", "options": ["gekauft", "kauft", "gekaufen"], "answer": 0, "explanation": "Düzenli fiilde ge- ... -t kalıbı kullanılır: gekauft."},
+        {"question": "Ich ___ Pizza gegessen.", "options": ["habe", "bin", "hat"], "answer": 0, "explanation": "essen fiili haben ile Perfekt yapar: ich habe."},
+        {"question": "Wir haben Deutsch ___. (lernen)", "options": ["gelernt", "gelernen", "lernt"], "answer": 0, "explanation": "lernen → gelernt."}
+      ]
+    },
+    {
+      "unit_id": "a2-u1",
+      "unit_order": 1,
+      "unit_title": "Vergangenheit: Erlebnisse erzählen",
+      "order_number": 2,
+      "title": "Ich bin gefahren – Perfekt mit sein",
+      "description": "Hareket ve durum değişikliği fiilleriyle Perfekt.",
+      "sections": [
+        {"type": "text", "heading": "sein ile Perfekt", "body": "Yer değiştirme ve durum değişikliği bildiren fiiller sein ile Perfekt yapar: gehen, fahren, kommen, fliegen, bleiben, werden ve sein fiilinin kendisi."},
+        {"type": "table", "heading": "Sık kullanılan fiiller", "headers": ["Fiil", "Partizip II", "Türkçe"], "rows": [["gehen", "gegangen", "gitmek (yürümek)"], ["fahren", "gefahren", "gitmek (araçla)"], ["kommen", "gekommen", "gelmek"], ["fliegen", "geflogen", "uçmak"], ["bleiben", "geblieben", "kalmak"], ["sein", "gewesen", "olmak"]]},
+        {"type": "dialogue", "heading": "Diyalog", "lines": [
+          {"speaker": "Lena", "de": "Wohin bist du gestern gefahren?", "tr": "Dün nereye gittin?"},
+          {"speaker": "Max", "de": "Ich bin mit dem Zug nach Hamburg gefahren.", "tr": "Trenle Hamburg'a gittim."},
+          {"speaker": "Lena", "de": "Und wie war es?", "tr": "Peki nasıldı?"},
+          {"speaker": "Max", "de": "Es war sehr schön!", "tr": "Çok güzeldi!"}
+        ]}
+      ],
+      "exercises": [
+        {"question": "Ich ___ nach Berlin gefahren.", "options": ["bin", "habe", "ist"], "answer": 0, "explanation": "fahren bir hareket fiili olduğu için sein ile Perfekt yapar: ich bin."},
+        {"question": "kommen fiilinin Partizip II'si hangisidir?", "options": ["gekommen", "kommt", "gekomm"], "answer": 0, "explanation": "kommen → gekommen."},
+        {"question": "Er ist den ganzen Tag zu Hause ___. (bleiben)", "options": ["geblieben", "gebleibt", "bleiben"], "answer": 0, "explanation": "bleiben → geblieben ve sein ile kullanılır."}
+      ]
+    },
+    {
+      "unit_id": "a2-u1",
+      "unit_order": 1,
+      "unit_title": "Vergangenheit: Erlebnisse erzählen",
+      "order_number": 3,
+      "title": "Am Wochenende – geçmiş zamanı sıralamak",
+      "description": "Zaman ifadeleri ve olayları sırayla anlatmak.",
+      "sections": [
+        {"type": "text", "heading": "Zaman ifadeleri", "body": "Geçmişi anlatırken zaman ifadeleri olayların yerini belirler: gestern (dün), letzte Woche (geçen hafta), vor zwei Tagen (iki gün önce)."},
+        {"type": "text", "heading": "Olayları sıralama", "body": "zuerst (önce), dann (sonra), danach (ondan sonra), zum Schluss (en sonunda) bağlaçları olayların sırasını gösterir."},
+        {"type": "dialogue", "heading": "Diyalog", "lines": [
+          {"speaker": "Anna", "de": "Was hast du letzte Woche gemacht?", "tr": "Geçen hafta ne yaptın?"},
+          {"speaker": "Tom", "de": "Zuerst habe ich meine Eltern besucht. Danach bin ich ins Kino gegangen.", "tr": "Önce ailemi ziyaret ettim. Sonra sinemaya gittim."}
+        ]},
+        {"type": "tip", "body": "Danach cümleye girdiğinde fiil ikinci sırada kalır: Danach bin ich gegangen."}
+      ],
+      "exercises": [
+        {"question": "vor zwei Tagen ne anlama gelir?", "options": ["iki gün önce", "iki gün sonra", "iki gün boyunca"], "answer": 0, "explanation": "vor, önce anlamına gelir."},
+        {"question": "Olayların başında kullanılan bağlaç hangisidir?", "options": ["zuerst", "gestern", "bitte"], "answer": 0, "explanation": "zuerst, önce / ilk olarak demektir."},
+        {"question": "„Danach bin ich nach Hause gegangen.“ cümlesinde danach ne anlama gelir?", "options": ["ondan sonra", "ondan önce", "hâlâ"], "answer": 0, "explanation": "danach, ondan sonra demektir."}
+      ]
+    },
+    {
+      "unit_id": "a2-u2",
+      "unit_order": 2,
+      "unit_title": "Yetenek, izin ve zorunluluk",
+      "order_number": 1,
+      "title": "Ich kann schwimmen – können und dürfen",
+      "description": "Yetenek ve izin bildiren modal fiiller.",
+      "sections": [
+        {"type": "text", "heading": "Modal fiiller", "body": "Modal fiil cümlenin ikinci sırasında çekimlenir; anlam fiili (yalın hâlde) cümlenin sonuna gider: Ich kann gut schwimmen."},
+        {"type": "table", "heading": "können ve dürfen", "headers": ["Zamir", "können (yetenek)", "dürfen (izin)"], "rows": [["ich", "kann", "darf"], ["du", "kannst", "darfst"], ["er / sie / es", "kann", "darf"], ["wir", "können", "dürfen"], ["ihr", "könnt", "dürft"], ["sie / Sie", "können", "dürfen"]]},
+        {"type": "dialogue", "heading": "Diyalog", "lines": [
+          {"speaker": "Lena", "de": "Kannst du Auto fahren?", "tr": "Araba kullanabilir misin?"},
+          {"speaker": "Max", "de": "Ja, ich kann Auto fahren. Aber hier darf man nicht parken.", "tr": "Evet, araba kullanabilirim. Ama burada park etmek yasak."}
+        ]}
+      ],
+      "exercises": [
+        {"question": "Ich ___ gut schwimmen. (können)", "options": ["kann", "kannst", "können"], "answer": 0, "explanation": "ich ile können → kann."},
+        {"question": "Hier ___ man nicht rauchen. (dürfen)", "options": ["darf", "dürfen", "darfst"], "answer": 0, "explanation": "man ile dürfen → darf."},
+        {"question": "Modal fiil cümlesinde anlam fiili nerede durur?", "options": ["Cümlenin sonunda", "Modal fiilin yanında", "Cümlenin başında"], "answer": 0, "explanation": "Anlam fiili yalın hâlde cümlenin sonuna gider."}
+      ]
+    },
+    {
+      "unit_id": "a2-u2",
+      "unit_order": 2,
+      "unit_title": "Yetenek, izin ve zorunluluk",
+      "order_number": 2,
+      "title": "Du musst nicht kommen – müssen und sollen",
+      "description": "Zorunluluk, gereksizlik, yasak ve tavsiye.",
+      "sections": [
+        {"type": "table", "heading": "Anlam farkları", "headers": ["Kalıp", "Anlamı"], "rows": [["müssen", "zorunda olmak"], ["nicht müssen", "gerek yok (yapmak zorunda değil)"], ["nicht dürfen", "yasak (yapmamalı)"], ["sollen", "tavsiye ya da görev"]]},
+        {"type": "table", "heading": "müssen ve sollen", "headers": ["Zamir", "müssen", "sollen"], "rows": [["ich", "muss", "soll"], ["du", "musst", "sollst"], ["er / sie / es", "muss", "soll"], ["wir", "müssen", "sollen"], ["ihr", "müsst", "sollt"], ["sie / Sie", "müssen", "sollen"]]},
+        {"type": "dialogue", "heading": "Diyalog", "lines": [
+          {"speaker": "Anna", "de": "Ich muss morgen früh aufstehen.", "tr": "Yarın sabah erken kalkmak zorundayım."},
+          {"speaker": "Tom", "de": "Du solltest heute früh schlafen gehen.", "tr": "Bugün erken yatsan iyi olur."}
+        ]},
+        {"type": "tip", "body": "Tavsiye verirken sollte (Konjunktiv II) daha yumuşak bir ifadedir: Du solltest mehr Wasser trinken."}
+      ],
+      "exercises": [
+        {"question": "„Du ___ nicht kommen, es ist frei.“ (gerek yok anlamında)", "options": ["musst", "darfst", "sollst"], "answer": 0, "explanation": "nicht müssen gerek olmadığını anlatır."},
+        {"question": "„Man ___ hier nicht parken.“ (yasak anlamında)", "options": ["darf", "muss", "soll"], "answer": 0, "explanation": "Yasak için nicht dürfen kullanılır."},
+        {"question": "„Du ___ mehr Wasser trinken.“ (tavsiye)", "options": ["solltest", "musst", "kannst"], "answer": 0, "explanation": "Tavsiye için sollte kullanılır."}
+      ]
+    },
+    {
+      "unit_id": "a2-u2",
+      "unit_order": 2,
+      "unit_title": "Yetenek, izin ve zorunluluk",
+      "order_number": 3,
+      "title": "Ich möchte … – wollen und möchten",
+      "description": "Niyet bildirme ve nazik istekler.",
+      "sections": [
+        {"type": "text", "heading": "wollen ve möchten", "body": "wollen niyet ya da plan anlatır. möchten ise nazik bir istektir ve sipariş verirken daha uygundur: Ich möchte einen Tee, bitte."},
+        {"type": "table", "heading": "Çekimler", "headers": ["Zamir", "wollen", "möchten"], "rows": [["ich", "will", "möchte"], ["du", "willst", "möchtest"], ["er / sie / es", "will", "möchte"], ["wir", "wollen", "möchten"], ["ihr", "wollt", "möchtet"], ["sie / Sie", "wollen", "möchten"]]},
+        {"type": "dialogue", "heading": "Diyalog", "lines": [
+          {"speaker": "Lena", "de": "Was möchtest du essen?", "tr": "Ne yemek istersin?"},
+          {"speaker": "Max", "de": "Ich will morgen nach Ankara fahren. Heute möchte ich einfach zu Hause bleiben.", "tr": "Yarın Ankara'ya gitmeyi planlıyorum. Bugün ise evde kalmak istiyorum."}
+        ]}
+      ],
+      "exercises": [
+        {"question": "Nazik bir istek için hangisi uygundur?", "options": ["Ich möchte einen Tee.", "Ich will einen Tee.", "Ich muss einen Tee."], "answer": 0, "explanation": "möchten nazik bir istek bildirir."},
+        {"question": "„Ich ___ morgen nach Ankara fahren.“ (plan anlamında)", "options": ["will", "möchte", "darf"], "answer": 0, "explanation": "Plan ve niyet için wollen kullanılır."},
+        {"question": "„Sie ___ einen Kaffee.“ (möchten)", "options": ["möchte", "möchten", "möchtet"], "answer": 1, "explanation": "sie (onlar) ile möchten kullanılır."}
+      ]
+    },
+    {
+      "unit_id": "a2-u3",
+      "unit_order": 3,
+      "unit_title": "Gesundheit und Arzt",
+      "order_number": 1,
+      "title": "Ich habe Kopfschmerzen – Körper und Beschwerden",
+      "description": "Vücut bölümleri ve şikâyetleri anlatmak.",
+      "sections": [
+        {"type": "table", "heading": "Vücut bölümleri", "headers": ["Almanca", "Türkçe"], "rows": [["der Kopf", "baş"], ["der Hals", "boyun / boğaz"], ["der Rücken", "sırt"], ["der Bauch", "karın"], ["das Bein", "bacak"], ["die Hand", "el"]]},
+        {"type": "text", "heading": "Şikâyet bildirme", "body": "Ağrı için Ich habe ... -schmerzen kalıbı kullanılır: Kopfschmerzen, Halsschmerzen, Bauchschmerzen. Bir uzvun ağrısı için Mein Bein tut weh. kalıbı yaygındır."},
+        {"type": "dialogue", "heading": "Diyalog", "lines": [
+          {"speaker": "Anna", "de": "Was ist los?", "tr": "Ne oldu?"},
+          {"speaker": "Ali", "de": "Ich habe Halsschmerzen und mir ist kalt.", "tr": "Boğazım ağrıyor ve üşüyorum."}
+        ]}
+      ],
+      "exercises": [
+        {"question": "„Ich habe Kopfschmerzen.“ ne anlama gelir?", "options": ["Başım ağrıyor.", "Karnım ağrıyor.", "Boğazım kuru."], "answer": 0, "explanation": "Kopf baş, Schmerzen ağrı demektir."},
+        {"question": "der Rücken hangi anlama gelir?", "options": ["sırt", "boyun", "el"], "answer": 0, "explanation": "der Rücken, sırt demektir."},
+        {"question": "„Mein Bein ___ weh.“ (tun)", "options": ["tut", "tust", "tun"], "answer": 0, "explanation": "tun fiilinin er/sie/es ile çekimi tut'tur."}
+      ]
+    },
+    {
+      "unit_id": "a2-u3",
+      "unit_order": 3,
+      "unit_title": "Gesundheit und Arzt",
+      "order_number": 2,
+      "title": "Beim Arzt – doktorda",
+      "description": "Randevu almak, şikâyeti anlatmak ve reçete istemek.",
+      "sections": [
+        {"type": "table", "heading": "Doktor ve eczane", "headers": ["Almanca", "Türkçe"], "rows": [["der Termin", "randevu"], ["das Rezept", "reçete"], ["die Tablette", "hap"], ["die Apotheke", "eczane"], ["erkältet sein", "nezle olmak"], ["Fieber haben", "ateşi olmak"]]},
+        {"type": "text", "heading": "Randevu", "body": "Randevu için Ich möchte einen Termin machen. kalıbını kullanırsınız. Doktor size Was fehlt Ihnen? diye sorar."},
+        {"type": "dialogue", "heading": "Diyalog", "lines": [
+          {"speaker": "Arzt", "de": "Guten Tag, was fehlt Ihnen?", "tr": "İyi günler, şikâyetiniz nedir?"},
+          {"speaker": "Patientin", "de": "Ich habe seit zwei Tagen Fieber.", "tr": "İki gündür ateşim var."},
+          {"speaker": "Arzt", "de": "Sie haben eine Erkältung. Nehmen Sie diese Tabletten zweimal täglich.", "tr": "Nezlesiniz. Bu haplardan günde iki kez alın."}
+        ]}
+      ],
+      "exercises": [
+        {"question": "Doktordan randevu almak için hangi cümle uygundur?", "options": ["Ich möchte einen Termin machen.", "Ich bin ein Termin.", "Ich habe Termin Arzt."], "answer": 0, "explanation": "Ich möchte einen Termin machen. doğru kalıptır."},
+        {"question": "das Rezept ne demektir?", "options": ["reçete", "randevu", "hap"], "answer": 0, "explanation": "das Rezept, reçete demektir."},
+        {"question": "„Ich bin erkältet.“ ne anlama gelir?", "options": ["Nezleyim.", "Karnım aç.", "Uykum var."], "answer": 0, "explanation": "erkältet sein, nezle olmak demektir."}
+      ]
+    },
+    {
+      "unit_id": "a2-u3",
+      "unit_order": 3,
+      "unit_title": "Gesundheit und Arzt",
+      "order_number": 3,
+      "title": "Gesund leben – sağlıklı yaşam",
+      "description": "Spor, beslenme ve tavsiye ifadeleri.",
+      "sections": [
+        {"type": "table", "heading": "Sağlık kelimeleri", "headers": ["Almanca", "Türkçe"], "rows": [["Sport treiben", "spor yapmak"], ["gesund essen", "sağlıklı beslenmek"], ["das Gemüse", "sebze"], ["genug schlafen", "yeterince uyumak"], ["aufhören zu rauchen", "sigarayı bırakmak"]]},
+        {"type": "text", "heading": "Tavsiye", "body": "Tavsiye için sollte kullanılır: Ich sollte mehr Gemüse essen. Man sollte viel Wasser trinken."},
+        {"type": "dialogue", "heading": "Diyalog", "lines": [
+          {"speaker": "Lena", "de": "Ich treibe kaum Sport. Was soll ich machen?", "tr": "Neredeyse hiç spor yapmıyorum. Ne yapmalıyım?"},
+          {"speaker": "Max", "de": "Du solltest zweimal pro Woche Sport machen und mehr Gemüse essen.", "tr": "Haftada iki kez spor yapman ve daha çok sebze yemen iyi olur."}
+        ]}
+      ],
+      "exercises": [
+        {"question": "„Ich ___ mehr Gemüse essen.“ (tavsiye)", "options": ["sollte", "wollte", "konnte"], "answer": 0, "explanation": "Tavsiye için sollte kullanılır."},
+        {"question": "Sport treiben ne anlama gelir?", "options": ["spor yapmak", "uyumak", "yemek yemek"], "answer": 0, "explanation": "Sport treiben, spor yapmak demektir."},
+        {"question": "aufhören ne anlama gelir?", "options": ["bırakmak / durdurmak", "başlamak", "kalkmak"], "answer": 0, "explanation": "aufhören, bir şeyi bırakmak ya da durdurmak demektir."}
+      ]
+    },
+    {
+      "unit_id": "a2-u4",
+      "unit_order": 4,
+      "unit_title": "Reisen und Wohnen",
+      "order_number": 1,
+      "title": "Größer, schneller, am besten – Komparativ",
+      "description": "Karşılaştırma ve en üstünlük derecesi.",
+      "sections": [
+        {"type": "table", "heading": "Karşılaştırma tablosu", "headers": ["Temel", "Komparativ", "Superlativ"], "rows": [["schnell", "schneller", "am schnellsten"], ["groß", "größer", "am größten"], ["gut", "besser", "am besten"], ["viel", "mehr", "am meisten"]]},
+        {"type": "text", "heading": "Kalıplar", "body": "Karşılaştırmada als kullanılır: Berlin ist größer als Bonn. Eşitlik için so ... wie kullanılır: Der Bus ist so schnell wie der Zug."},
+        {"type": "dialogue", "heading": "Diyalog", "lines": [
+          {"speaker": "Anna", "de": "Ist der Zug schneller als der Bus?", "tr": "Tren otobüsten daha hızlı mı?"},
+          {"speaker": "Tom", "de": "Ja, aber das Flugzeug ist am schnellsten.", "tr": "Evet, ama uçak en hızlısı."}
+        ]}
+      ],
+      "exercises": [
+        {"question": "„Berlin ist ___ als München.“ (groß)", "options": ["größer", "groß", "am größten"], "answer": 0, "explanation": "Karşılaştırmada -er eki gelir: größer."},
+        {"question": "gut için karşılaştırma (Komparativ) hangisidir?", "options": ["besser", "guter", "gutest"], "answer": 0, "explanation": "gut → besser."},
+        {"question": "„Das ist ___ Restaurant der Stadt.“ (en iyi)", "options": ["das beste", "am besten", "der bester"], "answer": 0, "explanation": "Önünde artikel olduğunda das beste kullanılır."}
+      ]
+    },
+    {
+      "unit_id": "a2-u4",
+      "unit_order": 4,
+      "unit_title": "Reisen und Wohnen",
+      "order_number": 2,
+      "title": "Im Hotel – otelde",
+      "description": "Oda rezervasyonu, resepsiyon ve kahvaltı.",
+      "sections": [
+        {"type": "table", "heading": "Otel kelimeleri", "headers": ["Almanca", "Türkçe"], "rows": [["das Zimmer", "oda"], ["die Rezeption", "resepsiyon"], ["der Schlüssel", "anahtar"], ["das Frühstück", "kahvaltı"], ["inklusive", "dahil"], ["reservieren", "rezervasyon yapmak"]]},
+        {"type": "dialogue", "heading": "Diyalog", "lines": [
+          {"speaker": "Gast", "de": "Guten Abend. Ich habe ein Zimmer für zwei Personen reserviert.", "tr": "İyi akşamlar. İki kişilik bir oda rezerve ettim."},
+          {"speaker": "Empfangsdame", "de": "Ja, Herr Schmidt. Das Frühstück ist inklusive. Hier ist Ihr Schlüssel.", "tr": "Evet, Bay Schmidt. Kahvaltı dahil. Buyurun anahtarınız."},
+          {"speaker": "Gast", "de": "Wann ist das Check-out?", "tr": "Çıkış saati kaçta?"}
+        ]}
+      ],
+      "exercises": [
+        {"question": "Oda rezervasyonunu anlatan cümle hangisidir?", "options": ["Ich habe ein Zimmer reserviert.", "Ich bin ein Zimmer.", "Ich habe Zimmer gehen."], "answer": 0, "explanation": "reservieren, rezerve etmek demektir; haben ile Perfekt kurulur."},
+        {"question": "„Das Frühstück ist inklusive.“ ne anlama gelir?", "options": ["Kahvaltı dahil.", "Kahvaltı yok.", "Kahvaltı sonra."], "answer": 0, "explanation": "inklusive, dahil demektir."},
+        {"question": "der Schlüssel ne demektir?", "options": ["anahtar", "oda", "resepsiyon"], "answer": 0, "explanation": "der Schlüssel, anahtar demektir."}
+      ]
+    },
+    {
+      "unit_id": "a2-u4",
+      "unit_order": 4,
+      "unit_title": "Reisen und Wohnen",
+      "order_number": 3,
+      "title": "Eine Wohnung suchen – daire aramak",
+      "description": "Kira, oda sayısı ve daire özelliklerini konuşmak.",
+      "sections": [
+        {"type": "table", "heading": "Daire kelimeleri", "headers": ["Almanca", "Türkçe"], "rows": [["die Miete", "kira"], ["die Nebenkosten", "aidat ve diğer giderler"], ["das Bad", "banyo"], ["die Küche", "mutfak"], ["möbliert", "eşyalı"], ["zentral", "merkezi"]]},
+        {"type": "text", "heading": "Daire tarifi", "body": "Die Wohnung hat zwei Zimmer, eine Küche und ein Bad. Warmmiete, aidatlar dahil kira demektir; Kaltmiete ise aidatsız kiradır."},
+        {"type": "dialogue", "heading": "Diyalog", "lines": [
+          {"speaker": "Makler", "de": "Die Wohnung ist zentral und möbliert.", "tr": "Daire merkezi ve eşyalı."},
+          {"speaker": "Frau Yılmaz", "de": "Ist die Miete inklusive Nebenkosten?", "tr": "Kira aidatlar dahil mi?"},
+          {"speaker": "Makler", "de": "Nein, die Nebenkosten kommen dazu.", "tr": "Hayır, aidatlar ayrıca ödenir."}
+        ]}
+      ],
+      "exercises": [
+        {"question": "„Die Miete ist zu hoch.“ ne anlama gelir?", "options": ["Kira çok yüksek.", "Kira çok düşük.", "Kira ödendi."], "answer": 0, "explanation": "zu hoch, çok yüksek demektir."},
+        {"question": "„Die Wohnung hat zwei Zimmer und eine ___.“ (mutfak)", "options": ["Küche", "Bad", "Miete"], "answer": 0, "explanation": "die Küche, mutfaktır."},
+        {"question": "möbliert ne demektir?", "options": ["eşyalı", "boş", "yeni"], "answer": 0, "explanation": "möbliert, eşyalı demektir."}
+      ]
+    }
+  ]
+}

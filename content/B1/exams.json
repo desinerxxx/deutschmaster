@@ -1,0 +1,23 @@
+{
+  "level": "B1",
+  "package_version": 1,
+  "exams": [
+    {
+      "title": "B1 Seviye Sınavı",
+      "description": "Konjunktiv II, Relativsätze, Passiv, Konnektoren, Genitiv ve Reflexivpronomen. Geçme puanı 60.",
+      "passing_score": 60,
+      "questions": [
+        {"question": "Wenn ich mehr Zeit ___, würde ich öfter reisen.", "options": ["hätte", "habe", "hatte"], "answer": 0, "explanation": "Koşul cümlesinde 'haben' fiilinin Konjunktiv II biçimi 'hätte' dir."},
+        {"question": "Das ist der Mann, ___ gestern angerufen hat.", "options": ["der", "den", "dem"], "answer": 0, "explanation": "Yan cümlede özne olan eril isim için 'der' kullanılır."},
+        {"question": "Das Fenster ___ gestern geöffnet.", "options": ["wurde", "ist", "hat"], "answer": 0, "explanation": "Geçmiş zaman edilgen çatıda 'werden' fiilinin 'wurde' biçimi kullanılır."},
+        {"question": "Er lernt jeden Tag, ___ er die Prüfung besteht.", "options": ["damit", "obwohl", "trotzdem"], "answer": 0, "explanation": "'damit' bir amacı bildirir: sınavı geçmek amacıyla."},
+        {"question": "Ich ___ morgen pünktlich kommen.", "options": ["werde", "würde", "wirst"], "answer": 0, "explanation": "Gelecek zaman (Futur I) 'werden' + mastar ile kurulur."},
+        {"question": "Trotz des ___ gingen wir spazieren.", "options": ["Regens", "Regen", "Regenes"], "answer": 0, "explanation": "'trotz' edatı Genitiv ister: des Regens."},
+        {"question": "Ich freue ___ auf den Urlaub.", "options": ["mich", "mir", "dich"], "answer": 0, "explanation": "'sich freuen' fiili dönüşlü olup Akkusativ 'mich' ister."},
+        {"question": "Es war kalt, ___ sind wir zu Hause geblieben.", "options": ["deshalb", "obwohl", "trotzdem"], "answer": 0, "explanation": "'deshalb' bir sonucu bildirir: soğuk olduğu için evde kaldık."},
+        {"question": "Das Buch, ___ ich gelesen habe, ist spannend.", "options": ["das", "dem", "den"], "answer": 0, "explanation": "Nötr bir isim için Akkusativ yan cümlede 'das' kullanılır."},
+        {"question": "Die Entscheidung ___ von der Firma getroffen.", "options": ["wird", "werden", "ist"], "answer": 0, "explanation": "Şimdiki zaman edilgen çatıda 'werden' tekil öznede 'wird' olur."}
+      ]
+    }
+  ]
+}

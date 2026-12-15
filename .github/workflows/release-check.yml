@@ -1,0 +1,51 @@
+name: Sürüm denetimi
+
+# "v*" etiketi itildiğinde sürüm numarasını ve testleri doğrular. Bu aşamada EXE üretmez
+# ve hiçbir yere yükleme yapmaz; EXE paketleme Aşama 18'de eklenecek.
+on:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: windows-latest
+    timeout-minutes: 20
+    env:
+      QT_QPA_PLATFORM: offscreen
+      PYTHONUTF8: "1"
+    steps:
+      - name: Depoyu al
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Etiket ile VERSION dosyasını karşılaştır
+        shell: pwsh
+        run: |
+          $version = (Get-Content VERSION -Raw).Trim()
+          $tag = "${{ github.ref_name }}".TrimStart("v")
+          if ($version -ne $tag) {
+            Write-Error "Etiket v$tag ama VERSION dosyası $version. Önce sürümü eşitleyin."
+            exit 1
+          }
+          Write-Output "Sürüm doğrulandı: $version"
+
+      - name: Python kur
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements-dev.txt
+
+      - name: Bağımlılıkları kur
+        run: python -m pip install -r requirements-dev.txt
+
+      - name: Testleri çalıştır
+        run: python -m pytest -q
+
+      - name: Duman testi
+        run: python main.py --smoke-test

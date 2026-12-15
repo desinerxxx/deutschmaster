@@ -1,0 +1,158 @@
+{
+  "level": "B1",
+  "package_version": 1,
+  "topics": [
+    {
+      "order_number": 1,
+      "title": "Konjunktiv II: würde, hätte, wäre, könnte",
+      "explanation": "Konjunktiv II nazik istekleri, dilekleri ve varsayımları anlatır. haben, sein ve können için özel biçimler kullanılır (hätte, wäre, könnte). Diğer fiillerde würde + Infinitiv kalıbı tercih edilir: Ich würde gern reisen. Yan cümlede ve 'wenn' koşullarında sık görülür.",
+      "examples": [
+        {"de": "Ich hätte gern einen Kaffee.", "tr": "Bir kahve istemek isterdim."},
+        {"de": "Wenn ich Zeit hätte, würde ich Sport machen.", "tr": "Vaktim olsaydı spor yapardım."},
+        {"de": "Könnten Sie mir bitte helfen?", "tr": "Bana yardım edebilir misiniz, lütfen?"}
+      ],
+      "common_mistakes": [
+        "würde + Infinitiv kalıbında fiil sona gider: Ich würde gern kommen (Ich würde kommen gern değil).",
+        "Konjunktiv II, geçmiş anlam taşımaz: Ich hätte Zeit = 'vaktim olurdu', gerçek geçmiş için Perfekt kullanılır."
+      ],
+      "exercises": [
+        {"question": "Wenn ich mehr Zeit ___, würde ich Sport machen.", "options": ["hätte", "habe", "hatte"], "answer": 0, "explanation": "haben için Konjunktiv II biçimi hätte'dir."},
+        {"question": "„Ich ___ gern Deutsch sprechen.“", "options": ["würde", "wäre", "hätte"], "answer": 0, "explanation": "Genel fiiller için würde + Infinitiv kullanılır."},
+        {"question": "„___ Sie mir bitte helfen?“ (nazik istek)", "options": ["Könnten", "Konnten", "Können"], "answer": 0, "explanation": "Nazik istekte können'in Konjunktiv II biçimi könnten kullanılır."}
+      ]
+    },
+    {
+      "order_number": 2,
+      "title": "Relativsätze",
+      "explanation": "Relativsatz bir ismi açıklar. Relativpronomen, ismin cinsiyeti ve çoğulu ile belirlenir (der, die, das, die); yan cümledeki rolü ise çekimini belirler: özne için der/die/das/die, nesne için den/die/das/die. Yan cümlede çekimli fiil sona gider.",
+      "examples": [
+        {"de": "Das ist die Stadt, die ich liebe.", "tr": "Bu, sevdiğim şehir."},
+        {"de": "Der Film, den wir gesehen haben, war langweilig.", "tr": "Birlikte izlediğimiz film sıkıcıydı."},
+        {"de": "Die Kinder, die dort spielen, sind meine Nichten.", "tr": "Orada oynayan çocuklar benim yeğenlerim."}
+      ],
+      "common_mistakes": [
+        "Eril nesnede der değil den kullanılır: Der Mann, den ich kenne.",
+        "Yan cümledeki fiil sona gider ve yan cümle virgülle ayrılır."
+      ],
+      "exercises": [
+        {"question": "Das ist die Stadt, ___ ich liebe.", "options": ["die", "der", "den"], "answer": 0, "explanation": "Dişil nesnede relativpronomen die'dir."},
+        {"question": "Der Film, ___ wir gesehen haben, war langweilig.", "options": ["den", "der", "dem"], "answer": 0, "explanation": "Eril nesnede den kullanılır."},
+        {"question": "Die Kinder, ___ dort spielen, sind meine Nichten.", "options": ["die", "den", "denen"], "answer": 0, "explanation": "Yan cümlede özne olan çoğul isimde die kullanılır."}
+      ]
+    },
+    {
+      "order_number": 3,
+      "title": "Passiv Präsens",
+      "explanation": "Passiv, eylemin kim tarafından yapıldığından çok, ne olduğunu anlatır. Kalıp: werden (çekimli) + Partizip II. Yapanı belirtmek için von kullanılır. Özne tekilse wird, çoğulsa werden kullanılır.",
+      "examples": [
+        {"de": "Das Haus wird gebaut.", "tr": "Ev inşa ediliyor."},
+        {"de": "Die Briefe werden jeden Tag geschrieben.", "tr": "Mektuplar her gün yazılıyor."},
+        {"de": "Das Buch wird von vielen Menschen gelesen.", "tr": "Kitap birçok insan tarafından okunuyor."}
+      ],
+      "common_mistakes": [
+        "Partizip II sona gider: wird geöffnet (wird öffnet değil).",
+        "Passivde özne ile werden/wird uyumlu olmalıdır: Die Fenster werden geputzt."
+      ],
+      "exercises": [
+        {"question": "Die Fenster ___ geputzt.", "options": ["werden", "wird", "sind"], "answer": 0, "explanation": "Çoğul özne ile werden kullanılır."},
+        {"question": "Die Zeitung ___ jeden Morgen gebracht.", "options": ["wird", "werden", "ist"], "answer": 0, "explanation": "Tekil özne (die Zeitung) ile wird kullanılır."},
+        {"question": "Das Essen ___ gekocht.", "options": ["wird", "werden", "kocht"], "answer": 0, "explanation": "Tekil özne ile wird; Partizip II gekocht sona gider."}
+      ]
+    },
+    {
+      "order_number": 4,
+      "title": "Nebensätze mit obwohl und damit",
+      "explanation": "obwohl (-e rağmen) karşıtlık, damit (-sın diye) amaç bildirir. İki bağlaçla açılan yan cümlede çekimli fiil sona gider.",
+      "examples": [
+        {"de": "Obwohl ich müde bin, lerne ich weiter.", "tr": "Yorgun olmama rağmen çalışmaya devam ediyorum."},
+        {"de": "Ich schreibe es auf, damit ich es nicht vergesse.", "tr": "Unutmamak için not alıyorum."},
+        {"de": "Ich lerne jeden Tag, damit ich die Prüfung bestehe.", "tr": "Sınavı geçmek için her gün çalışıyorum."}
+      ],
+      "common_mistakes": [
+        "obwohl ile weil karıştırılmamalı: obwohl karşıtlık, weil neden bildirir.",
+        "Yan cümle başta olduğunda ana cümlenin fiili özneden önce gelir."
+      ],
+      "exercises": [
+        {"question": "___ ich müde bin, lerne ich weiter.", "options": ["Obwohl", "Damit", "Trotzdem"], "answer": 0, "explanation": "obwohl bir yan cümle açar; trotzdem bağlaçtır, yan cümle açmaz."},
+        {"question": "Ich schreibe es auf, damit ich es nicht ___.", "options": ["vergesse", "vergisst", "vergessen"], "answer": 0, "explanation": "ich ile çekim -e alır."},
+        {"question": "Ich lerne jeden Tag, ___ ich die Prüfung bestehe.", "options": ["damit", "obwohl", "wenn"], "answer": 0, "explanation": "Amaç için damit kullanılır."}
+      ]
+    },
+    {
+      "order_number": 5,
+      "title": "Futur I: werden + Infinitiv",
+      "explanation": "Gelecek zamanı için werden (çekimli) + Infinitiv kalıbı kullanılır. Infinitiv cümlenin sonuna gider. Yakın gelecek planlarında şimdiki zaman da yaygındır.",
+      "examples": [
+        {"de": "Morgen werde ich meine Freundin besuchen.", "tr": "Yarın arkadaşımı ziyaret edeceğim."},
+        {"de": "Wir werden bald ein neues Auto haben.", "tr": "Yakında yeni bir arabamız olacak."},
+        {"de": "Es wird nächste Woche regnen.", "tr": "Gelecek hafta yağmur yağacak."}
+      ],
+      "common_mistakes": [
+        "Infinitiv sona gider: Ich werde lernen (Ich werde lerne değil).",
+        "ich werde, du wirst, er wird çekimlerini karıştırmayın."
+      ],
+      "exercises": [
+        {"question": "Morgen ___ ich meine Freundin besuchen.", "options": ["werde", "wird", "werden"], "answer": 0, "explanation": "ich ile werden → werde."},
+        {"question": "Wir ___ bald ein neues Auto haben.", "options": ["werden", "wird", "werdet"], "answer": 0, "explanation": "wir ile werden çoğul biçimi kullanılır."},
+        {"question": "Es ___ nächste Woche regnen.", "options": ["wird", "werde", "werden"], "answer": 0, "explanation": "es ile werden → wird."}
+      ]
+    },
+    {
+      "order_number": 6,
+      "title": "Präpositionen mit Genitiv",
+      "explanation": "wegen (-den dolayı), trotz (-e rağmen), während (-sırasında) ve statt (-yerine) edatları genitiv ister. Genitivde eril ve nötr isimlere -(e)s, dişil isimlere -(e)n değişmez; artikeller des (eril/nötr) ve der (dişil) olur.",
+      "examples": [
+        {"de": "Wegen des schlechten Wetters fahren wir nicht.", "tr": "Kötü hava yüzünden gitmiyoruz."},
+        {"de": "Trotz des Regens gehen wir spazieren.", "tr": "Yağmura rağmen yürüyüşe çıkıyoruz."},
+        {"de": "Während des Kurses habe ich viel gelernt.", "tr": "Kurs sırasında çok şey öğrendim."}
+      ],
+      "common_mistakes": [
+        "Genitiv edatlarını dativle karıştırmayın: wegen des Regens (doğru), wegen dem Regen (konuşma dilinde yaygın ama resmi yazıda yanlış).",
+        "statt ve während'ın anlamlarını ayırt edin: statt yerine, während sırasında."
+      ],
+      "exercises": [
+        {"question": "___ des Regens bleiben wir zu Hause.", "options": ["Wegen", "Trotz", "Während"], "answer": 0, "explanation": "wegen nedenini bildirir ve genitiv ister."},
+        {"question": "___ des Urlaubs habe ich viel gelesen.", "options": ["Während", "Statt", "Wegen"], "answer": 0, "explanation": "während, zaman anlatır ve genitiv ister."},
+        {"question": "Statt ___ Autos nehme ich den Bus.", "options": ["des", "dem", "den"], "answer": 0, "explanation": "Genitivde nötr isim için des kullanılır."}
+      ]
+    },
+    {
+      "order_number": 7,
+      "title": "Reflexivpronomen: sich freuen, sich interessieren",
+      "explanation": "Bazı fiiller sich ile kullanılır: sich freuen (sevinmek), sich interessieren für (ilgilenmek), sich erinnern an (hatırlamak). Zamirler: mich, dich, sich, uns, euch, sich. Bu fiiller genellikle akkusatif ister.",
+      "examples": [
+        {"de": "Ich freue mich auf die Ferien.", "tr": "Tatilleri dört gözle bekliyorum."},
+        {"de": "Er interessiert sich für Musik.", "tr": "Müzikle ilgileniyor."},
+        {"de": "Wir erinnern uns an den Urlaub.", "tr": "Tatili hatırlıyoruz."}
+      ],
+      "common_mistakes": [
+        "Zamir fiile uyumlu olmalı: ich freue mich, du freust dich, er freut sich.",
+        "sich interessieren her zaman für ile kullanılır: Ich interessiere mich für Kunst."
+      ],
+      "exercises": [
+        {"question": "Ich freue ___ auf die Ferien.", "options": ["mich", "mir", "dich"], "answer": 0, "explanation": "sich freuen akkusatif zamirle kullanılır: mich."},
+        {"question": "Er interessiert ___ für Musik.", "options": ["sich", "sie", "ihn"], "answer": 0, "explanation": "Üçüncü tekil kişi için sich kullanılır."},
+        {"question": "Wir erinnern ___ an den Urlaub.", "options": ["uns", "euch", "sich"], "answer": 0, "explanation": "wir ile zamir uns'tur."}
+      ]
+    },
+    {
+      "order_number": 8,
+      "title": "Konnektoren: deshalb, trotzdem, außerdem",
+      "explanation": "Bu bağlaçlar ana cümleler arasında bağ kurar ve cümlenin fiilini ikinci sıraya getirir: deshalb (bu yüzden), trotzdem (buna rağmen), außerdem (ayrıca). Virgülle ayrılan ikinci ana cümlede özne ile fiil yer değiştirir.",
+      "examples": [
+        {"de": "Es ist kalt, deshalb ziehe ich eine Jacke an.", "tr": "Hava soğuk, bu yüzden bir ceket giyiyorum."},
+        {"de": "Das Hotel ist teuer, trotzdem ist es sehr schön.", "tr": "Otel pahalı, ama yine de çok güzel."},
+        {"de": "Das Essen ist gut. Außerdem ist die Bedienung freundlich.", "tr": "Yemek iyi. Ayrıca servis de nazik."}
+      ],
+      "common_mistakes": [
+        "Bağlaçtan sonra fiil ikinci sırada kalır: Es regnet, deshalb bleibe ich zu Hause.",
+        "deshalb/trotzdem bir yan cümle açmaz; weil/obwohl ile karıştırılmamalı."
+      ],
+      "exercises": [
+        {"question": "Es ist kalt, ___ ziehe ich eine Jacke an.", "options": ["deshalb", "obwohl", "damit"], "answer": 0, "explanation": "deshalb sonuç bildirir ve ana cümle kurar."},
+        {"question": "Das Hotel ist teuer; ___ ist es sehr schön.", "options": ["trotzdem", "damit", "weil"], "answer": 0, "explanation": "trotzdem karşıtlık bildirir ve ana cümle kurar."},
+        {"question": "Das Essen ist gut. ___ ist die Bedienung freundlich.", "options": ["Außerdem", "Deshalb", "Trotzdem"], "answer": 0, "explanation": "außerdem, ayrıca anlamında bir ekleme yapar."}
+      ]
+    }
+  ]
+}

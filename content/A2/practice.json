@@ -1,0 +1,60 @@
+{
+  "level": "A2",
+  "package_version": 1,
+  "reading": [
+    {
+      "id": "a2-r1",
+      "title": "Ein Wochenende in Wien",
+      "text": "Letztes Wochenende bin ich nach Wien gefahren. Ich habe das Schloss Schönbrunn besucht und viele Fotos gemacht. Am Abend habe ich in einem kleinen Restaurant Wiener Schnitzel gegessen. Leider hatte mein Zug zurück zwei Stunden Verspätung.",
+      "questions": [
+        {"question": "Wohin ist die Person gefahren?", "options": ["Nach Berlin", "Nach Wien", "Nach Graz"], "answer": 1, "explanation": "Letztes Wochenende ist sie nach Wien gefahren."},
+        {"question": "Was hat die Person besucht?", "options": ["Ein Museum", "Das Schloss Schönbrunn", "Einen Park"], "answer": 1, "explanation": "Sie hat das Schloss Schönbrunn besucht."},
+        {"question": "Was war mit dem Zug?", "options": ["Er war pünktlich", "Er hatte Verspätung", "Er ist ausgefallen"], "answer": 1, "explanation": "Der Zug hatte zwei Stunden Verspätung."}
+      ]
+    },
+    {
+      "id": "a2-r2",
+      "title": "Beim Arzt",
+      "text": "Herr Schmidt war letzte Woche beim Arzt, weil er Kopfschmerzen hatte. Der Arzt hat ihm empfohlen, mehr Wasser zu trinken und abends früher zu schlafen. Jetzt geht es Herrn Schmidt besser. Er möchte auch öfter Sport machen.",
+      "questions": [
+        {"question": "Warum war Herr Schmidt beim Arzt?", "options": ["Er hatte Fieber", "Er hatte Kopfschmerzen", "Er brauchte ein Rezept"], "answer": 1, "explanation": "Er hatte Kopfschmerzen."},
+        {"question": "Was empfiehlt der Arzt?", "options": ["Mehr Kaffee trinken", "Mehr Wasser trinken", "Mehr Fleisch essen"], "answer": 1, "explanation": "Der Arzt empfiehlt, mehr Wasser zu trinken."},
+        {"question": "Was möchte Herr Schmidt?", "options": ["Öfter Sport machen", "Nach Wien fahren", "Eine Woche Urlaub nehmen"], "answer": 0, "explanation": "Er möchte auch öfter Sport machen."}
+      ]
+    }
+  ],
+  "writing": [
+    {
+      "id": "a2-w1",
+      "prompt": "Geçen hafta yaptığın bir seyahati anlat. Perfekt kullan ('habe' veya 'bin' ile).",
+      "min_words": 15,
+      "max_words": 80,
+      "required": ["habe"],
+      "sample": "Letztes Wochenende habe ich meine Freundin in Wien besucht. Wir haben viele Museen besichtigt und sind abends essen gegangen."
+    },
+    {
+      "id": "a2-w2",
+      "prompt": "Arkadaşına sağlıklı yaşam için bir tavsiye yaz. 'solltest' kelimesini kullan.",
+      "min_words": 15,
+      "max_words": 60,
+      "required": ["solltest"],
+      "sample": "Lieber Tom, du solltest öfter Sport machen, weil es dir gut tut. Wir könnten am Samstag zusammen joggen."
+    },
+    {
+      "id": "a2-w3",
+      "prompt": "Bir daire ilanına cevap yaz: kendini tanıt ve daireyi görmek istediğini belirt. 'Ich interessiere mich' kullan.",
+      "min_words": 20,
+      "max_words": 70,
+      "required": ["Ich interessiere mich", "Wohnung"],
+      "sample": "Sehr geehrte Frau Berger, ich interessiere mich sehr für die Wohnung in der Hauptstraße. Könnte ich am Montag einen Termin bekommen?"
+    }
+  ],
+  "translation": [
+    {"id": "a2-t1", "turkish": "Dün akşam çok yorgundum, bu yüzden erken uyudum.", "accepted": ["Gestern Abend war ich sehr müde, deshalb habe ich früh geschlafen.", "Gestern Abend war ich sehr müde, darum habe ich früh geschlafen."]},
+    {"id": "a2-t2", "turkish": "Doktor bana bol su içmemi önerdi.", "accepted": ["Der Arzt hat mir empfohlen, viel Wasser zu trinken."]},
+    {"id": "a2-t3", "turkish": "Gelecek hafta Viyana'ya gitmek istiyorum.", "accepted": ["Nächste Woche möchte ich nach Wien fahren.", "Nächste Woche möchte ich nach Wien reisen."]},
+    {"id": "a2-t4", "turkish": "Otelde bir oda rezervasyonu yaptım.", "accepted": ["Ich habe im Hotel ein Zimmer reserviert.", "Ich habe ein Zimmer im Hotel reserviert."]},
+    {"id": "a2-t5", "turkish": "Trenim iki saat gecikti.", "accepted": ["Mein Zug hatte zwei Stunden Verspätung."]},
+    {"id": "a2-t6", "turkish": "Bu daire benim için çok küçük.", "accepted": ["Diese Wohnung ist für mich sehr klein.", "Die Wohnung ist für mich sehr klein."]}
+  ]
+}

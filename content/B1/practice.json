@@ -1,0 +1,59 @@
+{
+  "level": "B1",
+  "package_version": 1,
+  "reading": [
+    {
+      "id": "b1-r1",
+      "title": "Homeoffice – Vor- und Nachteile",
+      "text": "Viele Firmen erlauben heute Homeoffice. Der größte Vorteil ist die Zeit, die man sich beim Pendeln spart. Außerdem können Beschäftigte ihre Arbeit oft flexibler einteilen. Doch es gibt auch Nachteile: Manche Menschen fühlen sich zu Hause einsam, und die Grenze zwischen Arbeit und Freizeit verschwimmt.",
+      "questions": [
+        {"question": "Was ist ein Vorteil von Homeoffice laut Text?", "options": ["Man spart Zeit beim Pendeln", "Man verdient mehr Geld", "Man hat mehr Kollegen"], "answer": 0, "explanation": "Der größte Vorteil ist die gesparte Pendelzeit."},
+        {"question": "Was ist ein Nachteil?", "options": ["Man fühlt sich zu Hause einsam", "Man hat zu wenig Arbeit", "Man muss immer ins Büro"], "answer": 0, "explanation": "Manche Menschen fühlen sich zu Hause einsam."},
+        {"question": "Was verschwimmt?", "options": ["Die Grenze zwischen Arbeit und Freizeit", "Die Farben im Büro", "Die Namen der Kollegen"], "answer": 0, "explanation": "Die Grenze zwischen Arbeit und Freizeit verschwimmt."}
+      ]
+    },
+    {
+      "id": "b1-r2",
+      "title": "Plastik vermeiden",
+      "text": "Jeder Einwohner Deutschlands verbraucht im Jahr viele Plastikverpackungen. Wer beim Einkaufen einen eigenen Beutel mitnimmt und Obst unverpackt kauft, kann den Müll deutlich reduzieren. Obwohl solche Gewohnheiten zunächst mühsam erscheinen, werden sie mit der Zeit selbstverständlich.",
+      "questions": [
+        {"question": "Was soll man beim Einkaufen mitnehmen?", "options": ["Einen eigenen Beutel", "Eine Kiste Wasser", "Eine Liste mit Preisen"], "answer": 0, "explanation": "Der Text empfiehlt einen eigenen Beutel."},
+        {"question": "Was sagt der Text über neue Gewohnheiten?", "options": ["Sie sind sofort leicht", "Sie werden mit der Zeit selbstverständlich", "Sie sind nie möglich"], "answer": 1, "explanation": "Mit der Zeit werden sie selbstverständlich."}
+      ]
+    }
+  ],
+  "writing": [
+    {
+      "id": "b1-w1",
+      "prompt": "İş başvurusu için motivasyon mektubunun ilk paragrafını yaz. 'würde' kullan (Konjunktiv II).",
+      "min_words": 25,
+      "max_words": 90,
+      "required": ["würde", "Ich bewerbe mich"],
+      "sample": "Sehr geehrte Damen und Herren, ich bewerbe mich um die Stelle als Assistentin. Ich würde gern in Ihrem Team arbeiten, weil ich viel Erfahrung habe."
+    },
+    {
+      "id": "b1-w2",
+      "prompt": "Homeoffice hakkında görüşünü yaz: bir avantaj ve bir dezavantaj ver. 'obwohl' bağlacını kullan.",
+      "min_words": 25,
+      "max_words": 100,
+      "required": ["obwohl"],
+      "sample": "Homeoffice hat viele Vorteile. Ein großer Vorteil ist die Zeit, die man beim Pendeln spart. Trotzdem fühlen sich manche Menschen einsam, obwohl sie flexibel arbeiten können. Deshalb sollten Firmen flexible Modelle anbieten, die beiden Seiten gerecht werden."
+    },
+    {
+      "id": "b1-w3",
+      "prompt": "Çevreyi korumak için bir öneri yaz. 'sollte' kelimesini kullan.",
+      "min_words": 20,
+      "max_words": 80,
+      "required": ["sollte"],
+      "sample": "Man sollte im Alltag weniger Plastik verwenden. Deshalb kann jeder beim Einkaufen einen eigenen Beutel mitnehmen. Obst kann man auch unverpackt kaufen, das spart viel Müll."
+    }
+  ],
+  "translation": [
+    {"id": "b1-t1", "turkish": "Eğer daha fazla zamanım olsaydı, bir dil kursuna katılırdım.", "accepted": ["Wenn ich mehr Zeit hätte, würde ich einen Sprachkurs besuchen.", "Wenn ich mehr Zeit hätte, würde ich an einem Sprachkurs teilnehmen."]},
+    {"id": "b1-t2", "turkish": "Bu kitap çevre sorunlarını anlatıyor.", "accepted": ["Dieses Buch beschreibt Umweltprobleme.", "Dieses Buch erzählt von Umweltproblemen."]},
+    {"id": "b1-t3", "turkish": "Yağmur yağmasına rağmen piknik yaptık.", "accepted": ["Obwohl es regnete, haben wir ein Picknick gemacht.", "Obwohl es geregnet hat, haben wir ein Picknick gemacht."]},
+    {"id": "b1-t4", "turkish": "Bu işi bitirmek için yardıma ihtiyacım var.", "accepted": ["Ich brauche Hilfe, um diese Arbeit zu beenden.", "Ich brauche Hilfe, um diese Aufgabe abzuschließen."]},
+    {"id": "b1-t5", "turkish": "Şirket yeni ürünler geliştirmeye karar verdi.", "accepted": ["Die Firma hat entschieden, neue Produkte zu entwickeln.", "Die Firma hat beschlossen, neue Produkte zu entwickeln."]},
+    {"id": "b1-t6", "turkish": "Toplantı ertelendi.", "accepted": ["Die Besprechung wurde verschoben.", "Das Meeting wurde verschoben.", "Die Sitzung wurde verschoben."]}
+  ]
+}

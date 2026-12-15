@@ -1,0 +1,256 @@
+{
+  "level": "B1",
+  "package_version": 1,
+  "lessons": [
+    {
+      "unit_id": "b1-u1",
+      "unit_order": 1,
+      "unit_title": "Arbeit und Karriere",
+      "order_number": 1,
+      "title": "Bewerbung – özgeçmiş ve iş görüşmesi",
+      "description": "İş başvurusu belgeleri ve görüşmede kendini anlatmak.",
+      "sections": [
+        {"type": "text", "heading": "Bir başvuru", "body": "Bir iş başvurusu genellikle özgeçmiş (Lebenslauf), ön yazı (Anschreiben) ve sertifikaları içerir. İş görüşmesinde kendinizi, deneyimlerinizi ve motivasyonunuzu net anlatmanız beklenir."},
+        {"type": "table", "heading": "Başvuru kelimeleri", "headers": ["Almanca", "Türkçe"], "rows": [["der Lebenslauf", "özgeçmiş"], ["das Anschreiben", "ön yazı"], ["das Vorstellungsgespräch", "iş görüşmesi"], ["das Zeugnis", "sertifika / referans belgesi"], ["die Berufserfahrung", "iş deneyimi"], ["die Stelle", "pozisyon, iş yeri"]]},
+        {"type": "dialogue", "heading": "Görüşme", "lines": [
+          {"speaker": "Personalchefin", "de": "Warum möchten Sie bei uns arbeiten?", "tr": "Neden bizde çalışmak istiyorsunuz?"},
+          {"speaker": "Bewerber", "de": "Ich interessiere mich für Ihr Unternehmen und habe drei Jahre Berufserfahrung im Vertrieb.", "tr": "Şirketinizle ilgileniyorum ve satış alanında üç yıl deneyimim var."}
+        ]},
+        {"type": "tip", "body": "Görüşmede somut örnekler vermek, genel ifadelerden daha güçlü bir izlenim bırakır."}
+      ],
+      "exercises": [
+        {"question": "der Lebenslauf ne demektir?", "options": ["özgeçmiş", "ön yazı", "iş görüşmesi"], "answer": 0, "explanation": "Lebenslauf, özgeçmiş demektir."},
+        {"question": "„Ich interessiere mich ___ die Stelle.“", "options": ["für", "auf", "an"], "answer": 0, "explanation": "sich interessieren fiili für ile kullanılır."},
+        {"question": "die Berufserfahrung ne anlama gelir?", "options": ["iş deneyimi", "meslek okulu", "maaş"], "answer": 0, "explanation": "Beruf meslek, Erfahrung deneyim demektir."}
+      ]
+    },
+    {
+      "unit_id": "b1-u1",
+      "unit_order": 1,
+      "unit_title": "Arbeit und Karriere",
+      "order_number": 2,
+      "title": "Ich hätte gern … – nazik istekler (Konjunktiv II)",
+      "description": "Dilek, nezaket ve varsayım bildiren Konjunktiv II.",
+      "sections": [
+        {"type": "text", "heading": "Konjunktiv II", "body": "Nazik istekler, dilekler ve varsayımlar için Konjunktiv II kullanılır. hätte (sahip olurdum), wäre (olurdum) ve könnte (yapabilirdi) en sık görülen biçimlerdir. Diğer fiillerde würde + Infinitiv kalıbı tercih edilir."},
+        {"type": "table", "heading": "Konjunktiv II çekimleri", "headers": ["Zamir", "haben", "sein", "können"], "rows": [["ich", "hätte", "wäre", "könnte"], ["du", "hättest", "wärst", "könntest"], ["er / sie / es", "hätte", "wäre", "könnte"], ["wir", "hätten", "wären", "könnten"], ["ihr", "hättet", "wärt", "könntet"], ["sie / Sie", "hätten", "wären", "könnten"]]},
+        {"type": "dialogue", "heading": "Diyalog", "lines": [
+          {"speaker": "Gast", "de": "Ich hätte gern einen Termin für Dienstag.", "tr": "Salı için bir randevu istiyorum."},
+          {"speaker": "Mitarbeiterin", "de": "Könnten Sie mir bitte Ihren Namen sagen?", "tr": "Bana adınızı söyleyebilir misiniz, lütfen?"}
+        ]}
+      ],
+      "exercises": [
+        {"question": "Nazik bir istek için hangisi uygundur?", "options": ["Ich hätte gern einen Termin.", "Ich habe einen Termin.", "Ich bin Termin."], "answer": 0, "explanation": "hätte gern, nazik bir istek bildirir."},
+        {"question": "„Ich ___ gern in Wien ___.“ (würde + wohnen)", "options": ["würde ... wohnen", "wohne ... würde", "würde ... wohne"], "answer": 0, "explanation": "würde çekimli fiil, wohnen cümlenin sonunda yer alır."},
+        {"question": "„Wenn ich mehr Zeit ___, würde ich Sport machen.“", "options": ["hätte", "habe", "hatte"], "answer": 0, "explanation": "Konjunktiv II biçimi hätte'dir."}
+      ]
+    },
+    {
+      "unit_id": "b1-u1",
+      "unit_order": 1,
+      "unit_title": "Arbeit und Karriere",
+      "order_number": 3,
+      "title": "Der Mann, der dort steht – Relativsätze",
+      "description": "Bir ismi ilgi cümlesiyle daha ayrıntılı tanımlamak.",
+      "sections": [
+        {"type": "text", "heading": "Relativpronomen", "body": "Yan cümle, bir ismi tanımlar. Relativpronomen, ismin cinsiyetini ve çoğulunu; yan cümledeki rolü (özne ya da nesne) ise çekimini belirler."},
+        {"type": "table", "heading": "Relativpronomen", "headers": ["Cins / Çoğul", "Nominativ (özne)", "Akkusativ (nesne)"], "rows": [["eril (der)", "der", "den"], ["dişil (die)", "die", "die"], ["nötr (das)", "das", "das"], ["çoğul (die)", "die", "die"]]},
+        {"type": "dialogue", "heading": "Diyalog", "lines": [
+          {"speaker": "Anna", "de": "Wer ist der Kollege, der neben dir sitzt?", "tr": "Yanında oturan meslektaş kim?"},
+          {"speaker": "Max", "de": "Das ist der Mann, den ich aus Hamburg kenne.", "tr": "Bu, Hamburg'dan tanıdığım adam."}
+        ]},
+        {"type": "tip", "body": "Yan cümlede çekimli fiil sona gider ve yan cümle virgülle ayrılır."}
+      ],
+      "exercises": [
+        {"question": "„Das ist der Mann, ___ dort steht.“ (özne, eril)", "options": ["der", "den", "die"], "answer": 0, "explanation": "Yan cümlede özne olan eril isim için der kullanılır."},
+        {"question": "„Das Buch, ___ ich lese, ist spannend.“ (nesne, nötr)", "options": ["das", "den", "die"], "answer": 0, "explanation": "Nötr isim, akkusativ nesnede das kalır."},
+        {"question": "„Die Frau, ___ ich kenne, arbeitet hier.“ (nesne, dişil)", "options": ["die", "der", "den"], "answer": 0, "explanation": "Dişil ve çoğul relativpronomen akkusativte die olur."}
+      ]
+    },
+    {
+      "unit_id": "b1-u2",
+      "unit_order": 2,
+      "unit_title": "Gesellschaft und Umwelt",
+      "order_number": 1,
+      "title": "Das Haus wird gebaut – Passiv",
+      "description": "Eylemin kim tarafından yapıldığından çok, ne olduğuna odaklanmak.",
+      "sections": [
+        {"type": "text", "heading": "Passiv Präsens", "body": "Kalıp: werden (çekimli) + Partizip II. Eylemi yapanın önemsiz olduğu ya da bilinmediği durumlarda kullanılır: Das Museum wird renoviert. Yapanı belirtmek için von kullanılır: Das Buch wird von vielen Menschen gelesen."},
+        {"type": "table", "heading": "Partizip II örnekleri", "headers": ["Fiil", "Partizip II", "Türkçe"], "rows": [["bauen", "gebaut", "inşa etmek"], ["schreiben", "geschrieben", "yazmak"], ["reparieren", "repariert", "tamir etmek"], ["öffnen", "geöffnet", "açmak"]]},
+        {"type": "dialogue", "heading": "Diyalog", "lines": [
+          {"speaker": "Lena", "de": "Wann wird das neue Museum eröffnet?", "tr": "Yeni müze ne zaman açılıyor?"},
+          {"speaker": "Tom", "de": "Es wird nächstes Jahr eröffnet.", "tr": "Gelecek yıl açılacak."}
+        ]}
+      ],
+      "exercises": [
+        {"question": "„Das Haus ___ gebaut.“", "options": ["wird", "werden", "ist"], "answer": 0, "explanation": "Tekil özne ile werden → wird."},
+        {"question": "„Die Briefe ___ geschrieben.“", "options": ["werden", "wird", "sind"], "answer": 0, "explanation": "Çoğul özne ile werden kullanılır."},
+        {"question": "öffnen fiilinin Partizip II'si hangisidir?", "options": ["geöffnet", "offen", "geöffent"], "answer": 0, "explanation": "öffnen → geöffnet."}
+      ]
+    },
+    {
+      "unit_id": "b1-u2",
+      "unit_order": 2,
+      "unit_title": "Gesellschaft und Umwelt",
+      "order_number": 2,
+      "title": "Müll trennen – Umweltschutz",
+      "description": "Çevre sorunlarını ve geri dönüşümü tartışmak.",
+      "sections": [
+        {"type": "table", "heading": "Çevre kelimeleri", "headers": ["Almanca", "Türkçe"], "rows": [["die Umwelt", "çevre"], ["der Müll", "çöp"], ["die Mülltrennung", "çöpleri ayırma"], ["recyceln", "geri dönüştürmek"], ["verschmutzen", "kirletmek"], ["sparen", "tasarruf etmek"]]},
+        {"type": "text", "heading": "Tartışma", "body": "Çevre konusunda görüş belirtirken bir sorunu, nedenini ve olası çözümü ayrı ayrı anlatmak tartışmayı netleştirir."},
+        {"type": "dialogue", "heading": "Diyalog", "lines": [
+          {"speaker": "Anna", "de": "Trennst du deinen Müll?", "tr": "Çöplerini ayırıyor musun?"},
+          {"speaker": "Max", "de": "Ja, Plastik und Papier werden recycelt. Das schützt die Umwelt.", "tr": "Evet, plastik ve kağıt geri dönüştürülüyor. Bu çevreyi korur."}
+        ]}
+      ],
+      "exercises": [
+        {"question": "recyceln ne demektir?", "options": ["geri dönüştürmek", "yakmak", "satın almak"], "answer": 0, "explanation": "recyceln, geri dönüştürmek demektir."},
+        {"question": "die Umwelt ne anlama gelir?", "options": ["çevre", "şehir", "ekonomi"], "answer": 0, "explanation": "die Umwelt, çevre demektir."},
+        {"question": "verschmutzen ne demektir?", "options": ["kirletmek", "temizlemek", "korumak"], "answer": 0, "explanation": "verschmutzen, kirletmek demektir."}
+      ]
+    },
+    {
+      "unit_id": "b1-u2",
+      "unit_order": 2,
+      "unit_title": "Gesellschaft und Umwelt",
+      "order_number": 3,
+      "title": "Obwohl und damit – Gegensatz und Absicht",
+      "description": "Karşıt durumları ve amaçları yan cümlelerle anlatmak.",
+      "sections": [
+        {"type": "text", "heading": "obwohl ve damit", "body": "obwohl (-e rağmen) karşıt bir durumu, damit (-mek için, amacıyla) ise amacı bildirir. İkisi de yan cümle açar ve çekimli fiil yan cümlenin sonuna gider."},
+        {"type": "dialogue", "heading": "Diyalog", "lines": [
+          {"speaker": "Lena", "de": "Obwohl es regnet, gehe ich heute spazieren.", "tr": "Yağmur yağmasına rağmen bugün yürüyüşe çıkıyorum."},
+          {"speaker": "Max", "de": "Ich spare Geld, damit ich nächstes Jahr reisen kann.", "tr": "Gelecek yıl seyahat edebilmek için para biriktiriyorum."}
+        ]},
+        {"type": "tip", "body": "Yan cümle başta olduğunda ana cümlede fiil özneden önce gelir: Obwohl es regnet, gehe ich ..."}
+      ],
+      "exercises": [
+        {"question": "„___ es regnet, gehe ich spazieren.“ (-e rağmen)", "options": ["Obwohl", "Damit", "Weil"], "answer": 0, "explanation": "obwohl karşıtlık bildirir."},
+        {"question": "„Ich spare Geld, ___ ich reisen kann.“ (amacıyla)", "options": ["damit", "obwohl", "trotzdem"], "answer": 0, "explanation": "damit amaç bildirir."},
+        {"question": "Yan cümlede çekimli fiil nerede durur?", "options": ["Cümlenin sonunda", "Özneden sonra", "Cümlenin başında"], "answer": 0, "explanation": "Yan cümlede çekimli fiil sona gider."}
+      ]
+    },
+    {
+      "unit_id": "b1-u3",
+      "unit_order": 3,
+      "unit_title": "Meinungen und Reisen",
+      "order_number": 1,
+      "title": "Meiner Meinung nach – görüş bildirmek",
+      "description": "Görüş belirtme, katılma ve katılmama kalıpları.",
+      "sections": [
+        {"type": "table", "heading": "Görüş kalıpları", "headers": ["Almanca", "Türkçe"], "rows": [["Meiner Meinung nach ...", "Bence ..."], ["Ich finde, dass ...", "Bence ... diye düşünüyorum"], ["Ich bin der Ansicht, dass ...", "Görüşüm şu ki ..."], ["Ich bin einverstanden.", "Katılıyorum."], ["Ich bin nicht einverstanden.", "Katılmıyorum."]]},
+        {"type": "text", "heading": "Dikkat", "body": "Ich finde, dass ... yan cümlesinde çekimli fiil sona gider: Ich finde, dass das Busfahren billiger ist."},
+        {"type": "dialogue", "heading": "Diyalog", "lines": [
+          {"speaker": "Anna", "de": "Meiner Meinung nach sollten Städte mehr Radwege bauen.", "tr": "Bence şehirler daha fazla bisiklet yolu yapmalı."},
+          {"speaker": "Tom", "de": "Ich bin nicht einverstanden. Radwege kosten sehr viel Geld.", "tr": "Katılmıyorum. Bisiklet yolları çok para tutuyor."}
+        ]}
+      ],
+      "exercises": [
+        {"question": "„Meiner Meinung nach“ ne anlama gelir?", "options": ["bence", "sonunda", "aslında"], "answer": 0, "explanation": "Meiner Meinung nach, bence demektir."},
+        {"question": "„Ich finde, dass ...“ kalıbında yan cümlenin fiili nerede durur?", "options": ["Cümlenin sonunda", "Özneden hemen sonra", "Cümlenin başında"], "answer": 0, "explanation": "dass yan cümlesinde çekimli fiil sona gider."},
+        {"question": "„Ich bin nicht einverstanden.“ ne anlama gelir?", "options": ["katılmıyorum", "katılıyorum", "emin değilim"], "answer": 0, "explanation": "nicht einverstanden, katılmamak demektir."}
+      ]
+    },
+    {
+      "unit_id": "b1-u3",
+      "unit_order": 3,
+      "unit_title": "Meinungen und Reisen",
+      "order_number": 2,
+      "title": "Probleme auf Reisen – seyahatte sorunlar",
+      "description": "Gecikme, iptal ve otelde şikâyet.",
+      "sections": [
+        {"type": "table", "heading": "Seyahat kelimeleri", "headers": ["Almanca", "Türkçe"], "rows": [["die Verspätung", "gecikme"], ["der Zug fällt aus", "tren iptal edildi"], ["die Beschwerde", "şikâyet"], ["die Entschädigung", "tazminat"], ["in Ordnung bringen", "düzeltmek"]]},
+        {"type": "dialogue", "heading": "Otelde şikâyet", "lines": [
+          {"speaker": "Gast", "de": "Entschuldigung, das Zimmer ist nicht sauber.", "tr": "Affedersiniz, oda temiz değil."},
+          {"speaker": "Rezeption", "de": "Das tut mir leid. Könnten wir Ihnen ein anderes Zimmer geben?", "tr": "Çok üzgünüm. Size başka bir oda verebilir miyiz?"}
+        ]},
+        {"type": "tip", "body": "Şikâyeti nazik, ama açık bir dille yapın: Könnten Sie das bitte in Ordnung bringen?"}
+      ],
+      "exercises": [
+        {"question": "die Verspätung ne demektir?", "options": ["gecikme", "iptal", "bilet"], "answer": 0, "explanation": "Verspätung, gecikme demektir."},
+        {"question": "„Der Zug fällt aus.“ ne anlama gelir?", "options": ["Tren iptal edildi.", "Tren erken geldi.", "Tren dolu."], "answer": 0, "explanation": "ausfallen, iptal olmak demektir."},
+        {"question": "die Beschwerde ne demektir?", "options": ["şikâyet", "tatil", "rezervasyon"], "answer": 0, "explanation": "Beschwerde, şikâyet demektir."}
+      ]
+    },
+    {
+      "unit_id": "b1-u3",
+      "unit_order": 3,
+      "unit_title": "Meinungen und Reisen",
+      "order_number": 3,
+      "title": "Deshalb, trotzdem, außerdem – argümanları bağlamak",
+      "description": "Sonuç, karşıtlık ve ekleme bağlaçları.",
+      "sections": [
+        {"type": "table", "heading": "Bağlaçlar", "headers": ["Bağlaç", "Anlamı", "Örnek"], "rows": [["deshalb", "bu yüzden", "Es regnet, deshalb bleibe ich zu Hause."], ["trotzdem", "buna rağmen", "Es regnet, trotzdem gehe ich raus."], ["außerdem", "ayrıca", "Außerdem ist die Wohnung billig."]]},
+        {"type": "tip", "body": "Bu bağlaçlardan sonra çekimli fiil ikinci sırada kalır: Es regnet, deshalb bleibe ich zu Hause."},
+        {"type": "dialogue", "heading": "Diyalog", "lines": [
+          {"speaker": "Lena", "de": "Die Wohnung ist zentral. Außerdem ist sie sehr hell.", "tr": "Daire merkezi. Ayrıca çok aydınlık."},
+          {"speaker": "Max", "de": "Sie ist aber teuer, trotzdem nehmen wir sie.", "tr": "Ama pahalı, buna rağmen onu alalım."}
+        ]}
+      ],
+      "exercises": [
+        {"question": "„Es regnet, ___ bleibe ich zu Hause.“ (bu yüzden)", "options": ["deshalb", "trotzdem", "außerdem"], "answer": 0, "explanation": "deshalb, sonuç bildirir."},
+        {"question": "„Es regnet, ___ gehe ich spazieren.“ (buna rağmen)", "options": ["trotzdem", "deshalb", "außerdem"], "answer": 0, "explanation": "trotzdem, karşıtlık bildirir."},
+        {"question": "Bir ekleme yapmak için hangisi uygundur?", "options": ["Außerdem", "Trotzdem", "Deshalb"], "answer": 0, "explanation": "außerdem, ayrıca demektir."}
+      ]
+    },
+    {
+      "unit_id": "b1-u4",
+      "unit_order": 4,
+      "unit_title": "Zukunft und Kommunikation",
+      "order_number": 1,
+      "title": "Ich werde morgen anrufen – Futur I",
+      "description": "Gelecek planlarını ve tahminleri anlatmak.",
+      "sections": [
+        {"type": "text", "heading": "Futur I", "body": "Kalıp: werden (çekimli) + Infinitiv. Infinitiv cümlenin sonuna gider. Gelecek planları için şimdiki zaman da sık kullanılır: Morgen fahre ich nach Hause."},
+        {"type": "table", "heading": "werden çekimi", "headers": ["Zamir", "werden"], "rows": [["ich", "werde"], ["du", "wirst"], ["er / sie / es", "wird"], ["wir", "werden"], ["ihr", "werdet"], ["sie / Sie", "werden"]]},
+        {"type": "dialogue", "heading": "Diyalog", "lines": [
+          {"speaker": "Anna", "de": "Wann rufst du den Kunden an?", "tr": "Müşteriyi ne zaman arayacaksın?"},
+          {"speaker": "Tom", "de": "Ich werde ihn morgen früh anrufen.", "tr": "Onu yarın sabah arayacağım."}
+        ]}
+      ],
+      "exercises": [
+        {"question": "„Ich ___ morgen anrufen.“", "options": ["werde", "wirst", "wird"], "answer": 0, "explanation": "ich ile werden → werde."},
+        {"question": "„Er ___ nächste Woche kommen.“", "options": ["wird", "werde", "werden"], "answer": 0, "explanation": "er ile werden → wird."},
+        {"question": "Futur I'de fiil nerede durur?", "options": ["Cümlenin sonunda (yalın hâlde)", "İkinci sırada", "Cümlenin başında"], "answer": 0, "explanation": "Anlam fiili yalın hâlde sona gider."}
+      ]
+    },
+    {
+      "unit_id": "b1-u4",
+      "unit_order": 4,
+      "unit_title": "Zukunft und Kommunikation",
+      "order_number": 2,
+      "title": "Wegen des Wetters – Präpositionen mit Genitiv",
+      "description": "Neden, karşıtlık, zaman ve yerine koyma edatları.",
+      "sections": [
+        {"type": "table", "heading": "Genitiv edatları", "headers": ["Edat", "Anlamı", "Örnek"], "rows": [["wegen", "-den dolayı", "wegen des Wetters"], ["trotz", "-e rağmen", "trotz des Regens"], ["während", "-sırasında", "während des Urlaubs"], ["statt", "-yerine", "statt des Autos"]]},
+        {"type": "dialogue", "heading": "Diyalog", "lines": [
+          {"speaker": "Lena", "de": "Wegen des Wetters bleiben wir heute zu Hause.", "tr": "Hava yüzünden bugün evde kalıyoruz."},
+          {"speaker": "Max", "de": "Trotz des Regens könnten wir doch spazieren gehen.", "tr": "Yağmura rağmen yürüyüşe çıkabiliriz aslında."}
+        ]}
+      ],
+      "exercises": [
+        {"question": "„___ des Regens bleiben wir zu Hause.“ (-den dolayı)", "options": ["Wegen", "Trotz", "Während"], "answer": 0, "explanation": "wegen, neden bildirir ve genitiv ister."},
+        {"question": "„___ des Urlaubs habe ich viel gelesen.“ (-sırasında)", "options": ["Während", "Statt", "Wegen"], "answer": 0, "explanation": "während, zaman bildirir ve genitiv ister."},
+        {"question": "„Statt ___ Autos nehme ich den Bus.“ (das Auto)", "options": ["des", "dem", "den"], "answer": 0, "explanation": "Genitivde nötr isim için des kullanılır."}
+      ]
+    },
+    {
+      "unit_id": "b1-u4",
+      "unit_order": 4,
+      "unit_title": "Zukunft und Kommunikation",
+      "order_number": 3,
+      "title": "Briefe und E-Mails schreiben",
+      "description": "Resmi ve samimi yazışmaların yapısı ve kalıpları.",
+      "sections": [
+        {"type": "table", "heading": "Hitap ve kapanış", "headers": ["Durum", "Hitap", "Kapanış"], "rows": [["Resmi, isim bilinmiyor", "Sehr geehrte Damen und Herren,", "Mit freundlichen Grüßen"], ["Resmi, isim biliniyor", "Sehr geehrte Frau Schmidt,", "Mit freundlichen Grüßen"], ["Samimi", "Liebe Anna,", "Viele Grüße"]]},
+        {"type": "text", "heading": "Yapı", "body": "Resmi bir e-posta kısa ve net olmalıdır: neden yazdığınızı ilk cümlede belirtin, gerekli bilgileri ortaya koyun, bir isteğiniz varsa açıkça ifade edin ve nazik bir kapanış yapın."},
+        {"type": "tip", "body": "Almancada Sehr geehrte ... hitabından sonra virgül konur, ardından yeni satırda metin başlar."}
+      ],
+      "exercises": [
+        {"question": "Resmi bir e-postanın kapanışı hangisidir?", "options": ["Mit freundlichen Grüßen", "Tschüss, bis bald", "Hallo Max"], "answer": 0, "explanation": "Mit freundlichen Grüßen, resmi kapanıştır."},
+        {"question": "„Sehr geehrte Damen und Herren“ ne zaman kullanılır?", "options": ["Resmi bir yazıda, isim bilinmediğinde", "Arkadaşa yazarken", "Mesajlaşmada"], "answer": 0, "explanation": "Kişinin adı bilinmediğinde resmi hitap kullanılır."},
+        {"question": "Samimi bir kapanış hangisidir?", "options": ["Viele Grüße", "Mit freundlichen Grüßen", "Hochachtungsvoll"], "answer": 0, "explanation": "Viele Grüße, samimi bir kapanıştır."}
+      ]
+    }
+  ]
+}
